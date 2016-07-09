@@ -65,14 +65,6 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 ----------------------------------------------------------------------------
 
-`<?php if ($custom_field['type'] == 'date') { ?>`
-
-`<\?php if \([$](\w+\b)\[\'(.*\b)\'\] == \'(.*\b)\'\) \{ \?\>`
-
-`{% if $1.$2 == '$3' %}`
-
-----------------------------------------------------------------------------
-
 `<?php if ($attribute_group['attribute_group_id'] == $attribute_group_id) { ?>`
 
 `<\?php if \([$](\w+\b)\[\'(.*\b)\'\] == [$](.*\b)\) \{ \?\>`
