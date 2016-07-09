@@ -1,6 +1,6 @@
 In 2.3+ we will switching the default template from basic PHP syntax to Twig. Twig is an Open Source template engine. You can read more about it [here]( http://twig.sensiolabs.org/). 
 
-The basic PHP template engine will still be available in OpenCart and depending on the template file extension OpenCart will use appropriate template engine.
+Don't worry! The basic PHP template engine will still be available in OpenCart and depending on the template file extension OpenCart will use appropriate template engine.
 
 * .tpl will use the PHP engine
 * .twig will use Twig engine
