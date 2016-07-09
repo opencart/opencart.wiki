@@ -67,7 +67,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<?php if ($sort == 'pd.name') { ?>`
 
-`<\?php if \([$](\w+\b) == \'(.*\b)\'\) \{ \?\>`
+`<\?php\s+if\s+\([$](\w+\b) == \'(.*\b)\'\)\s+\{\s+\?\>`
 
 `{% if $1 == '$2' %}`
 
