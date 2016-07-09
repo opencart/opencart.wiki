@@ -18,7 +18,7 @@ You will still need to close off the ifs and for statements with the below synta
 
 `<\?php echo [$](\w*\b)[;] \?\>`
 
-`{{  }}`
+`{{ \$1 }}`
 
 ----------------------------------------------------------------------------
 
