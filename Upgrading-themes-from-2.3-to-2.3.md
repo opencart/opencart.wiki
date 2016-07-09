@@ -136,6 +136,22 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 ----------------------------------------------------------------------------
 
+`<?php foreach ($marketplaces as $id => $name) { ?>`
+
+`<\?php foreach \([$](\w+)\s+as\s+[$](\w+)\s+=\>\s+[$](\w+)\)\s+\{ \?\>`
+
+`{% for $2, $3 in $1 %}`
+
+----------------------------------------------------------------------------
+
+`<?php foreach ($capture['shipping_info'] as $key => $shipping_info) { ?>`
+
+`<\?php foreach \([$](.*)\[\'(.*)\'\]\s+as\s+[$](.*)\s+=\>\s+[$](\w+)\)\s+\{ \?\>`
+
+`{% for $3, $4 in $1.$2 %}`
+
+----------------------------------------------------------------------------
+
 You will still need to close off the ifs and for statements with the below syntax.
 
 `{% endif %}`
