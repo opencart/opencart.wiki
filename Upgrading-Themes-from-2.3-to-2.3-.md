@@ -29,7 +29,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php if \([$](\w+\b)\) \{ \?\>`
 
-`{% if  %}`
+`{% if $1 %}`
 
 ----------------------------------------------------------------------------
 
@@ -37,7 +37,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php if \([$](\w+\b)\[\'(\w+\b)\'\]\) \{ \?\>`
 
-`{% if . %}`
+`{% if $1.$2 %}`
 
 ----------------------------------------------------------------------------
 
@@ -45,7 +45,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php if \(in_array\([$](\w+\b), [$](\w+\b)\)\) \{ \?\>`
 
-`{% if  in  %}`
+`{% if $1 in $2 %}`
 
 ----------------------------------------------------------------------------
 
@@ -53,7 +53,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php if \(in_array\([$](\w+\b)\[\'(.*\b)\'\], [$](\w+\b)\)\) \{ \?\>`
 
-`{% if  in . %}`
+`{% if $3 in $1.$2 %}`
 
 ----------------------------------------------------------------------------
 
@@ -61,7 +61,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php \} elseif \([$](\w+\b)\) \{ \?\>`
 
-`{% elseif  %}`
+`{% elseif $1 %}`
 
 ----------------------------------------------------------------------------
 
@@ -69,7 +69,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php \} elseif \([$](\w+\b) == \'(\w+\b)'\) \{ \?\>`
 
-`{% elseif  == '' %}`
+`{% elseif $1 == '$2' %}`
 
 ----------------------------------------------------------------------------
 
@@ -77,7 +77,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php if \([$](\w+\b) \> 0\) \{ \?\>`
 
-`{% if  > 0 %} `
+`{% if $1 > 0 %}`
 
 ----------------------------------------------------------------------------
 
@@ -85,7 +85,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php \} elseif \([$](\w+\b) \> 0\) \{ \?\>`
 
-`{% elseif  in < 0 %}`
+`{% elseif $1 in < 0 %}`
 
 ----------------------------------------------------------------------------
 
@@ -93,7 +93,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php foreach \([$](.*\b) as [$](.*\b)\) \{ \?\>`
 
-`{% for  in  %}`
+`{% for $2 in $1 %}`
 
 ----------------------------------------------------------------------------
 
@@ -101,7 +101,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php foreach \([$](.*\b)\[\'(.*\b)\'\] as [$](\w+)\) \{ \?\>`
 
-`{% for  in . %}`
+`{% for $3 in $1.$2 %}`
 
 ----------------------------------------------------------------------------
 
@@ -109,7 +109,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<\?php foreach \([$](.*\b)\[\'(.*\b)\'\]\[\'(.*\b)\'\] as [$](\w+)\) \{ \?\>`
 
-`{% for  in .. %}`
+`{% for $4 in $1.$2.$3 %}`
 
 ----------------------------------------------------------------------------
 
