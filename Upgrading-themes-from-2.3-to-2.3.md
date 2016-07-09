@@ -67,7 +67,7 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 `<?php } elseif ($amazon_login_button_size == 'large') { ?>`
 
-<\?php \} elseif \([$](\w+\b) == \'(.*\b)\'\) \{ \?\>
+`<\?php \} elseif \([$](\w+\b) == \'(.*\b)\'\) \{ \?\>`
 
 `{% elseif $1 == '$2' %}`
 
