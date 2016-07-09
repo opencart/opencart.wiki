@@ -1,4 +1,4 @@
-In 2.3+ we will switching the default template to Twig. Twig is an Open Source Templte engine.  templates engines from basic PHP syntax to 
+In 2.3+ we will switching the default template from basic PHP syntax to Twig. Twig is an Open Source template engine. You can read more about it [here]( http://twig.sensiolabs.org/). 
 
 {% endif %}
 {% endfor %}
