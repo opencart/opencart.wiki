@@ -9,8 +9,8 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 You will still need to close off the ifs and for statements with the below syntax.
 
-{% endif %}
-{% endfor %}
+`{% endif %}`
+`{% endfor %}`
 
 ----------------------------------------------------------------------------
 
@@ -18,7 +18,7 @@ You will still need to close off the ifs and for statements with the below synta
 
 `<\?php echo [$](\w*\b)[;] \?\>`
 
-`{{ \$1 }}`
+`{{ $1 }}`
 
 ----------------------------------------------------------------------------
 
