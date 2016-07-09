@@ -7,12 +7,6 @@ The basic PHP template engine will still be available in OpenCart and depending 
 
 Below I have created some regular expression code to help with your PHP IDE to mass search and replace basic PHP syntax with Twig syntax.
 
-You will still need to close off the ifs and for statements with the below syntax.
-
-`{% endif %}`
-
-`{% endfor %}`
-
 ----------------------------------------------------------------------------
 
 `<?php echo $var; ?>`
@@ -118,3 +112,9 @@ You will still need to close off the ifs and for statements with the below synta
 `{% for  in .. %}`
 
 ----------------------------------------------------------------------------
+
+You will still need to close off the ifs and for statements with the below syntax.
+
+`{% endif %}`
+
+`{% endfor %}`
