@@ -96,6 +96,14 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 ----------------------------------------------------------------------------
 
+`<?php if (isset($error_name[$language['language_id']])) { ?>`
+
+`<\?php\s+if\s+\(isset\([$](\w+\b)\[[$](.*\b)\[\'(.*\b)\'\]\]\)\) \{ \?\>`
+
+`{% if $1[$2.$3] %}`
+
+----------------------------------------------------------------------------
+
 `<?php } elseif ($percentage) { ?>`
 
 `<\?php \} elseif \([$](\w+\b)\) \{ \?\>`
