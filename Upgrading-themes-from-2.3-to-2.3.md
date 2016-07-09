@@ -17,6 +17,14 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 ----------------------------------------------------------------------------
 
+`<?php echo $error_name[$language['language_id']]; ?>`
+
+`<\?php\s+echo\s+[$](\w+)\[[$](.*)\[\'(.*)\'\]\]\; \?\>`
+
+`{{ $1[$2.$3] }}`
+
+----------------------------------------------------------------------------
+
 `<?php $attribute_row = 0; ?>`
 
 `<\?php [$](\w*\b) = 0[;] \?\>`
