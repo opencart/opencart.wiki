@@ -112,6 +112,14 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 ----------------------------------------------------------------------------
 
+`<?php echo (isset($account_custom_field[$custom_field['custom_field_id']]) ? $account_custom_field[$custom_field['custom_field_id']] : $custom_field['value']); ?>`
+
+`<\?php\s+echo\s+\(isset\([$](\w+\b)\[[$](.*\b)\[\'(.*\b)\'\]\]\)\s+\?\s+[$](.*\b)\[[$](.*\b)\[\'(.*\b)\'\]\] : [$](.*\b)\[\'(.*\b)\'\]\);\s+\?\>`
+
+`{% if $1[$2.$3] %} {{ $4[$5.$6] }} {% else %} {{ $7.$8 }} {% endif %}`
+
+----------------------------------------------------------------------------
+
 `<?php } elseif ($percentage) { ?>`
 
 `<\?php \} elseif \([$](\w+\b)\) \{ \?\>`
