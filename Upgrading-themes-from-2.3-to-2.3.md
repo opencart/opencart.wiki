@@ -57,6 +57,14 @@ Below I have created some regular expression code to help with your PHP IDE to m
 
 ----------------------------------------------------------------------------
 
+`<?php if (!$shipping) { ?>`
+
+`<\?php if \(\![$](\w+\b)\) \{ \?\>`
+
+`{% if not $1 %}`
+
+----------------------------------------------------------------------------
+
 `<?php if ($voucher['order']) { ?>`
 
 `<\?php if \([$](\w+\b)\[\'(\w+\b)\'\]\) \{ \?\>`
