@@ -25,6 +25,7 @@ Line feeds are handled automatically by Git, the repo is managed using LF. When 
 
 ***
 <a name="php-tags"/>
+
 ### PHP Tags
 
 Short PHP opening tags and ASP tags are not supported. The characters should be lowercase.
