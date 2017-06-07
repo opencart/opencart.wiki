@@ -14,7 +14,9 @@
 * [PHP CodeSniffer](#codesniffer)
 
 <a name="file-types"/>
+
 ### File types & encoding
+
 All PHP files with the exception of view/template files have the extension .php
 
 All view/template files have the extension .tpl
@@ -24,12 +26,15 @@ Line feeds are handled automatically by Git, the repo is managed using LF. When 
 ***
 <a name="php-tags"/>
 ### PHP Tags
+
 Short PHP opening tags and ASP tags are not supported. The characters should be lowercase.
-```
-<?php
-```
+
+
+
+`<?php`
 
 All PHP files must include a closing tag for versions before 2.0. PHP files in and after 2.0 will no longer have a closing tag.
+
 ```
 ?>
 ```
