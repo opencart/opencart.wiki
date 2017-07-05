@@ -1,6 +1,6 @@
-## MVC Structure
-
 OpenCart structure is split into 2 separate applications. One is the catalog (store front) and the other is the admin. Each application structure is based on the Model View Controller (MVC) paradigm.
+
+## MVC Structure
 
 ### Model
 
