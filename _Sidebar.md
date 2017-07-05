@@ -1,6 +1,6 @@
 Overview
 * [Home](https://github.com/opencart/opencart/wiki)
-* [Coding standards](https://github.com/opencart/opencart/wiki/Coding-standards)
+* [Coding Standards](https://github.com/opencart/opencart/wiki/Coding-Standards)
 * [OpenCart Structure](https://github.com/opencart/opencart/wiki/OpenCart-Structure)
 * [Library API](https://github.com/opencart/opencart/wiki/Library-API)
 * [Extension System](https://github.com/opencart/opencart/wiki/Extension-System)
