@@ -1,3 +1,5 @@
+(Work in Progress) should be finished by 10/7/2017
+
 1. [Introduction](https://github.com/opencart/opencart/wiki)
 1. [Coding standards](https://github.com/opencart/opencart/wiki/Coding-standards)
 1. [OpenCart Structure](https://github.com/opencart/opencart/wiki/OpenCart-Structure)
