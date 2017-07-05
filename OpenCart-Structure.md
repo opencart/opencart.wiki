@@ -58,13 +58,13 @@ So for example a blog extension structure maybe
 ### View
 (Add Content) 
 
-### System/Config
+### Config
 (Add Content) 
  
-### System/Library
+### Library
 (Add Content) 
 
-### System/Helpers
+### Helpers
 (Add Content) 
 
 ## Loading
