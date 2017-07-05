@@ -74,20 +74,20 @@ Counts the number of items in the provided array.
 
 <a name="request" />
 
-Request
+## Request
 
 <a name="response" />
 
-Response
+## Response
 
 <a name="session" />
 
-Session
+## Session
 
 <a name="template" />
 
-Template
+## Template
 
 <a name="url" />
 
-URL
+## URL
