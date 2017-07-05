@@ -5,12 +5,15 @@ OpenCart structure is split into 2 separate applications. One is the catalog (st
 A simplistic explanation:
 
 **Model**
+
 The functions for data storing, edited and retrieved. This can be done via a database, file, remote storing etc..
 
 **View**
+
 In web based MVC the view is normally where the templates are stored.
 
 **Controller**
+
 Generally where the data is stored, edited and retrieved.
 
 ### File structure
@@ -43,54 +46,3 @@ Generally where the data is stored, edited and retrieved.
  
 ### Loading
 (Add Content)
-
-## Extension System
-
-Types of extension
-
-analytics
-captcha
-dashboard
-feed
-fraud
-module
-payment
-report
-shipping
-theme
-total
-
-Allowed paths for extension files
- 
-**Admin**
-
-* admin/controller/extension/
-* admin/language/
-* admin/model/extension/
-* admin/view/image/
-* admin/view/javascript/
-* admin/view/stylesheet/
-* admin/view/template/extension/
-
-
-**Catalog**
-
-* catalog/controller/extension/
-* catalog/language/
-* catalog/model/extension/
-* catalog/view/javascript/
-* catalog/view/theme/
-
-
-**System**
-
-* system/config/
-* system/library/
-
-
-**Image**
-
-* image/catalog/
- 
-$this->load->model('extension/event');
-$this->load->model('extension/event');
