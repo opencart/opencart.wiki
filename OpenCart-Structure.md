@@ -57,6 +57,15 @@ So for example a blog extension structure maybe
  
 ### View
 (Add Content) 
+
+### System/Config
+(Add Content) 
  
+### System/Library
+(Add Content) 
+
+### System/Helpers
+(Add Content) 
+
 ## Loading
 (Add Content)
