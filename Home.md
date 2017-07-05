@@ -1,5 +1,3 @@
-Welcome to the opencart wiki!
-
 1. [Introduction](https://github.com/opencart/opencart/wiki)
 1. Coding Standards
 1. OpenCart Structure
