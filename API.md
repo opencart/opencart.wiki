@@ -24,13 +24,13 @@
 
 Counts the number of items in the provided array.
 
-<dl>
-  <dt>@param mixed[] $items</dt>
-  <dd>Array structure to count the elements of.</dd>
 
-  <dt>@return int</dt>
-  <dd>Returns the number of elements.</dd>
-</dl>
+#### @param mixed[] $items
+Array structure to count the elements of.
+
+#### @return int
+Returns the number of elements.
+
 
 
 
