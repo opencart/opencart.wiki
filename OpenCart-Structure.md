@@ -26,13 +26,13 @@ OpenCart structure is split into 2 separate applications. One is the catalog (st
 (Add Content)
 
 ### Language
-
 (Add Content)
  
 ### View
 (Add Content) 
  
 ### Loading
+(Add Content)
 
 ## Extension System
 
@@ -50,7 +50,6 @@ shipping
 theme
 total
 
- 
 Allowed paths for extension files
  
 **Admin**
