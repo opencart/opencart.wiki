@@ -36,25 +36,41 @@ Counts the number of items in the provided array.
 
 @return int Returns the number of elements
 
-<a name="cache" />
-
 <a name="config" />
+
+## Config
 
 <a name="db" />
 
+## DB
+
 <a name="document" />
+
+## Document
 
 <a name="encryption" />
 
+## Encryption
+
 <a name="image" />
+
+## Image
 
 <a name="language" />
 
+## Language
+
 <a name="log" />
+
+## Log
 
 <a name="mail" />
 
+## Mail
+
 <a name="pagination" />
+
+## Pagination
 
 <a name="request" />
 
