@@ -8,7 +8,7 @@ In version 3.0 we have added some additional path restrictions so extensions bei
 * [Introduction](https://github.com/opencart/opencart/wiki)
 * [Coding Standards](https://github.com/opencart/opencart/wiki/Coding-Standards)
 * [OpenCart Structure](https://github.com/opencart/opencart/wiki/OpenCart-Structure)
-* [Library API](https://github.com/opencart/opencart/wiki/OpenCart-Structure)
+* [API](https://github.com/opencart/opencart/wiki/OpenCart-Structure)
 * [Extension System](https://github.com/opencart/opencart/wiki/Extension-System)
 * [Events System](https://github.com/opencart/opencart/wiki/Events-System)
 * [Modification System](https://github.com/opencart/opencart/wiki/Modification-System)
