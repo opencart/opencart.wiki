@@ -2,36 +2,35 @@
 
 OpenCart structure is split into 2 separate applications. One is the catalog (store front) and the other is the admin. Each application structure is based on the Model View Controller (MVC) paradigm.
  
-File structure
-Admin
-admin/controller/
-admin/language/
-admin/model/
-admin/view/
+### File structure
+
+**Admin**
+* admin/controller/
+* admin/language/
+* admin/model/
+* admin/view/
  
-Catalog
-catalog/controller/
-catalog/language/
-catalog/model/
-catalog/view/
- 
- 
- 
-Coding Standards
- 
- 
-MVC Structure
+**Catalog**
+* catalog/controller/
+* catalog/language/
+* catalog/model/
+* catalog/view/
+
+## MVC Structure
+(Add Content)
  
 Controllers
+(Add Content)
  
+## Models
+(Add Content)
+
+## Language
+
+(Add Content)
  
-Models
- 
-Language
- 
- 
-View
- 
+## View
+(Add Content) 
  
 Loading Resources
  
