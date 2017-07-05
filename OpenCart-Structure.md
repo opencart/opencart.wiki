@@ -30,14 +30,24 @@ OpenCart structure is split into 2 separate applications. One is the catalog (st
 ### View
 (Add Content) 
  
-###
-Loading Resources
+### Loading
 
 ## Extension System
 
 Types of extension
- 
- 
+
+analytics
+captcha
+dashboard
+feed
+fraud
+module
+payment
+report
+shipping
+theme
+total
+
  
 Allowed paths for extension files
  
