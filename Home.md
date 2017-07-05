@@ -1,6 +1,6 @@
 (Work in Progress, should be finished by 10/7/2017)
 
-## Introduction
+# Introduction
 This guide is to give you a better understanding of how to create extensions for OpenCart.
  
 In version 3.0 we have added some additional path restrictions so extensions being installed  will not cause issues when uninstalling.
@@ -14,7 +14,7 @@ In version 3.0 we have added some additional path restrictions so extensions bei
 1. [Modification System](https://github.com/opencart/opencart/wiki/Modification-System)
 1. [Building a Blog Tutorial](https://github.com/opencart/opencart/wiki/Blog-Tutorial)
 
-## Important
+# Important
 
 The github repository should be used for bug reports and development tracking only.  For general support please visit the community forums at [forum.opencart.com](http://forum.opencart.com).
 
