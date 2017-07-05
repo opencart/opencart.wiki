@@ -13,19 +13,19 @@ When your module is installed you will want to register all events that your scr
 **Load the model**
 
 ```
-$this->load->model('extension/event');
+$this->load->model('setting/event');
 ```
 
 **Register your Event**
 
 ```
-$this->model_extension_event->addEvent(code, trigger, action);
+$this->model_setting_event->addEvent(code, trigger, action);
 ```
 
 **Example**
 
 ```
-$this->model_extension_event->addEvent('my_theme', 'catalog/controller/catalog/product/before', 'my_theme/product');
+$this->model_setting_event->addEvent('my_theme', 'catalog/controller/catalog/product/before', 'my_theme/product');
 ```
 #### Code
 Code should be a unique code that is unique only to your extensions. you could use your OpenCart username then the name of the extension.
@@ -85,7 +85,7 @@ When your module is uninstalled you will need to ensure that you remove all of t
 
 **Remove your Event**
 ```
-$this->model_extension_event->deleteEvent('my_theme');
+$this->model_setting_event->deleteEvent('my_theme');
 ```
 
 ## Using Events
