@@ -32,6 +32,8 @@ Generally where the data is stored, edited and retrieved.
 * catalog/model/
 * catalog/view/
 
+## Code structure
+
 ### Controllers
 (Add Content)
  
