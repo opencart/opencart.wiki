@@ -1,5 +1,5 @@
 Overview
-* [Home](https://github.com/opencart/opencart/wiki)
+* [Introduction](https://github.com/opencart/opencart/wiki/Introduction)
 * [Coding Standards](https://github.com/opencart/opencart/wiki/Coding-Standards)
 * [OpenCart Structure](https://github.com/opencart/opencart/wiki/OpenCart-Structure)
 * [API](https://github.com/opencart/opencart/wiki/Library-API)
