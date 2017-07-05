@@ -4,6 +4,8 @@ OpenCart structure is split into 2 separate applications. One is the catalog (st
 
 ### So what does MVC mean?
 
+A bit of simplistic explanation
+
 * Model - Generally where the functions for data storing, edited and retrieved. This can be done via a database lay
 * View - In web based MVC the view is normally where the templates are stored.
 * Controller - Generally where the data is stored, edited and retrieved.
