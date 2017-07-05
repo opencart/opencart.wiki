@@ -2,7 +2,7 @@
 
 OpenCart structure is split into 2 separate applications. One is the catalog (store front) and the other is the admin. Each application structure is based on the Model View Controller (MVC) paradigm.
 
-So what does MVC mean?
+### So what does MVC mean?
 
 * Model - Generally where the functions for data storing, edited and retrieved. This can be done via a database lay
 * View - In web based MVC the view is normally where the templates are stored.
