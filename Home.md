@@ -1,5 +1,3 @@
-> > The github repository should be used for bug reports and development tracking only.  For general support please visit the community forums at [forum.opencart.com](http://forum.opencart.com).
-
 Welcome to the opencart wiki!
 
 1. Introduction
@@ -15,3 +13,5 @@ Welcome to the opencart wiki!
 This guide is to give you a better understanding of how to create extensions for OpenCart.
  
 In version 3.0 we have added some additional path restrictions so extensions being installed  will not cause issues when uninstalling.
+
+> > The github repository should be used for bug reports and development tracking only.  For general support please visit the community forums at [forum.opencart.com](http://forum.opencart.com).
