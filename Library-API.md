@@ -37,18 +37,32 @@ Counts the number of items in the provided array.
 @return int Returns the number of elements
 
 <a name="cache" />
+
 <a name="config" />
+
 <a name="db" />
+
 <a name="document" />
+
 <a name="encryption" />
+
 <a name="image" />
+
 <a name="language" />
+
 <a name="log" />
+
 <a name="mail" />
+
 <a name="pagination" />
+
 <a name="request" />
+
 <a name="response" />
+
 <a name="session" />
+
 <a name="template" />
+
 <a name="url" />
 
