@@ -1,1 +1,0 @@
-OpenCart Extension Development Guide
