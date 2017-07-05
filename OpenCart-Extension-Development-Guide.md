@@ -9,7 +9,7 @@ Welcome to the opencart wiki!
 1. Modification System
 1. Building a Blog Tutorial
 
-## ## ## ## Introduction
+## Introduction
 This guide is to give you a better understanding of how to create extensions for OpenCart.
  
 In version 3.0 we have added some additional path restrictions so extensions being installed  will not cause issues when uninstalling.
