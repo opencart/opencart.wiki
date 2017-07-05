@@ -208,37 +208,52 @@ define('my_var', 'My constant string value');
 ```
 ***
 <a name="php-constants"/>
+
 ### PHP constants
+
 These types of constant (true,false,null) are set as lower case
 
 ###### Correct:
+
 ```
 $my_var = true;
 ```
 ###### Incorrect:
+
 ```
 $my_var = TRUE;
 ```
+
 ***
+
 <a name="html-css"/>
+
 ### HTML / CSS rules
+
 Class names and id's should be hyphenated and not use an underscore
 
 ###### Correct:
+
 ```
 class="my-class"
 ```
 ###### Incorrect:
+
 ```
 class="my_class"
 ```
+
 ***
+
 <a name="codesniffer"/>
+
 ### PHP CodeSniffer
+
 There is a [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) standard here:
 https://github.com/opencart/opencart/tree/master/tests/phpcs/OpenCart
 
 You can use this with a command along the following lines if you have PHP_CodeSniffer installed:
+
 ```
 phpcs --standard=phpcs.xml opencart
 ```
