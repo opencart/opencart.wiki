@@ -1,5 +1,8 @@
 Overview
 * [Home](https://github.com/opencart/opencart/wiki)
-* [Extension Development](https://github.com/opencart/opencart/wiki/Coding-standards)
-** [Events](https://github.com/opencart/opencart/wiki/Coding-standards)
-* [modification](https://github.com/opencart/opencart/wiki/Coding-standards)
+* [Coding Standards](https://github.com/opencart/opencart/wiki/Coding-standards)
+* [OpenCart Structure](https://github.com/opencart/opencart/wiki/Coding-standards)
+* [Library API](https://github.com/opencart/opencart/wiki/Coding-standards)
+* [Extension System](https://github.com/opencart/opencart/wiki/Coding-standards)
+* [Events System](https://github.com/opencart/opencart/wiki/Coding-standards)
+* [Building a Blog Tutorial](https://github.com/opencart/opencart/wiki/Coding-standards)
