@@ -46,5 +46,5 @@ Each part of MVC is a different type of component so they need to be stored in s
 ### View
 (Add Content) 
  
-### Loading
+#### Loading
 (Add Content)
