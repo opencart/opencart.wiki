@@ -1,7 +1,7 @@
 (Work in Progress, should be finished by 10/7/2017)
 
 1. [Introduction](https://github.com/opencart/opencart/wiki)
-1. [Coding standards](https://github.com/opencart/opencart/wiki/Coding-standards)
+1. [Coding Standards](https://github.com/opencart/opencart/wiki/Coding-Standards)
 1. [OpenCart Structure](https://github.com/opencart/opencart/wiki/OpenCart-Structure)
 1. [Library API](https://github.com/opencart/opencart/wiki/OpenCart-Structure)
 1. [Extension System](https://github.com/opencart/opencart/wiki/Extension-System)
