@@ -14,7 +14,7 @@ In web based MVC the view is normally where the templates are stored.
 
 ### Controller
 
-Generally where the data is stored, edited and retrieved.
+The bit in the middle where logic is used to choose which models to load and push the data into the template.
 
 ## File structure
 
