@@ -41,10 +41,14 @@ Each part of MVC is a different type of component so they need to be stored in s
 * system/storage/
 
 ## Code Structure
+As well as
 
 ### Controllers
-(Add Content)
+
+ControllerDirectoryFilename
  
+So for example a blog extension structure maybe
+
 ### Models
 (Add Content)
 
