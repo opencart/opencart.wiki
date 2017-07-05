@@ -42,6 +42,7 @@ All PHP files must include a closing tag for versions before 2.0. PHP files in a
 
 ***
 <a name="indentation"/>
+
 ### Indentation
 PHP files must be indented using the TAB character. 4 space tabs are not supported.
 
