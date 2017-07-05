@@ -24,17 +24,14 @@
 
 <dl>
   <dt>@param mixed[] $items</dt>
-  <dd>Is something people use sometimes.</dd>
+  <dd>Array structure to count the elements of.</dd>
 
-  <dt>Markdown in HTML</dt>
-  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+  <dt>@return int</dt>
+  <dd>Returns the number of elements.</em>.</dd>
 </dl>
 
 Counts the number of items in the provided array.
 
-@param mixed[] $items Array structure to count the elements of.
-
-@return int Returns the number of elements.
 
 ### get
 
