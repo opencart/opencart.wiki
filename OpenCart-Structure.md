@@ -14,7 +14,7 @@ In web based MVC the view is normally where the templates are stored.
 
 The bit in the middle where logic is used to choose which models to load and push the data into the view / template.
 
-## File structure
+## File Structure
 
 Each part of MVC is a different type of component so they need to be stored in separate folders.
 
@@ -32,7 +32,7 @@ Each part of MVC is a different type of component so they need to be stored in s
 * catalog/model/
 * catalog/view/
 
-## Code structure
+## Code Structure
 
 ### Controllers
 (Add Content)
