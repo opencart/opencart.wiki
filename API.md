@@ -22,6 +22,14 @@
 
 ### __constuct
 
+<dl>
+  <dt>@param mixed[] $items</dt>
+  <dd>Is something people use sometimes.</dd>
+
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
+
 Counts the number of items in the provided array.
 
 @param mixed[] $items Array structure to count the elements of.
