@@ -32,6 +32,13 @@ Each part of MVC is a different type of component so they need to be stored in s
 * catalog/model/
 * catalog/view/
 
+**System**
+
+* catalog/controller/
+* catalog/language/
+* catalog/model/
+* catalog/view/
+
 ## Code Structure
 
 ### Controllers
