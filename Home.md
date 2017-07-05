@@ -1,4 +1,4 @@
-(This wiki is a work iThis guide is to give you a better understanding of how to create extensions for OpenCart.
+This wiki is a work iThis guide is to give you a better understanding of how to create extensions for OpenCart.
 
 * [Introduction](https://github.com/opencart/opencart/wiki)
 * [Coding Standards](https://github.com/opencart/opencart/wiki/Coding-Standards)
