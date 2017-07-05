@@ -16,7 +16,7 @@ In web based MVC the view is normally where the templates are stored.
 
 Generally where the data is stored, edited and retrieved.
 
-### File structure
+## File structure
 
 **Admin**
 
