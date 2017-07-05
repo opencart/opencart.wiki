@@ -30,8 +30,6 @@ Line feeds are handled automatically by Git, the repo is managed using LF. When 
 
 Short PHP opening tags and ASP tags are not supported. The characters should be lowercase.
 
-
-
 `<?php`
 
 All PHP files must include a closing tag for versions before 2.0. PHP files in and after 2.0 will no longer have a closing tag.
@@ -44,13 +42,16 @@ All PHP files must include a closing tag for versions before 2.0. PHP files in a
 <a name="indentation"/>
 
 ### Indentation
+
 PHP files must be indented using the TAB character. 4 space tabs are not supported.
 
 HTML in template files (.tpl) must be indented using 2 spaces, not 4 spaces or TABS. JavaScript must be indented using the TAB character.
 
 ***
 <a name="spacing"/>
+
 ### Spacing
+
 IF, WHILE, FOR etc should have a space before and after the brackets.
 
 ###### Correct:
@@ -97,7 +98,9 @@ $var=1;
 
 ***
 <a name="whitespace"/>
+
 ### Whitespace
+
 After any code, but before a new line - there should be no white space. The same is true for an empty line.
 
 After the closing PHP tag it is extremely important to remove any white space.
