@@ -1,4 +1,4 @@
-(Work in Progress, should be finished by 10/7/2017)
+(This Wiki is a work in Progress, should be finished by 10/7/2017)
 
 # Important
 
