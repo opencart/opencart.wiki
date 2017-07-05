@@ -16,6 +16,7 @@
 * [template](#template)
 * [url](#url)
 
+<a name="cache" />
 
 ## Cache
 
@@ -34,3 +35,5 @@ Counts the number of items in the provided array.
 @param mixed[] $items Array structure to count the elements of.
 
 @return int Returns the number of elements
+
+<a name="test" />
