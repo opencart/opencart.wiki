@@ -1,20 +1,20 @@
 # Library
 
-* [cache](#cache)
-* [config](#config)
-* [db](#db)
-* [document](#document)
-* [encryption](#encryption)
-* [image](#image)
-* [language](#language)
-* [log](#log)
-* [mail](#mail)
-* [pagination](#pagination)
-* [request](#request)
-* [response](#response)
-* [session](#session)
-* [template](#template)
-* [url](#url)
+* [Cache](#cache)
+* [Config](#config)
+* [DB](#db)
+* [Document](#document)
+* [Encryption](#encryption)
+* [Image](#image)
+* [Language](#language)
+* [Log](#log)
+* [Mail](#mail)
+* [Pagination](#pagination)
+* [Request](#request)
+* [Response](#response)
+* [Session](#session)
+* [Template](#template)
+* [URL](#url)
 
 <a name="cache" />
 
@@ -36,4 +36,19 @@ Counts the number of items in the provided array.
 
 @return int Returns the number of elements
 
-<a name="test" />
+<a name="cache" />
+<a name="config" />
+<a name="db" />
+<a name="document" />
+<a name="encryption" />
+<a name="image" />
+<a name="language" />
+<a name="log" />
+<a name="mail" />
+<a name="pagination" />
+<a name="request" />
+<a name="response" />
+<a name="session" />
+<a name="template" />
+<a name="url" />
+
