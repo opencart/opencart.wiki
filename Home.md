@@ -1,6 +1,4 @@
 (This wiki is a work iThis guide is to give you a better understanding of how to create extensions for OpenCart.
- 
-In version 3.0 we have added some additional path restrictions so extensions being installed  will not cause issues when uninstalling.
 
 * [Introduction](https://github.com/opencart/opencart/wiki)
 * [Coding Standards](https://github.com/opencart/opencart/wiki/Coding-Standards)
