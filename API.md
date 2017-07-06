@@ -114,6 +114,20 @@ Counts the number of items in the provided array.
 ## URL
 
 
-#helpers
+<a name="helper" />
+
+# helpers
+
+<a name="action" />
+
+## Action
+
+<a name="registry" />
+
+## Registry
+
+<a name="Loader" />
+
+## Loader
 
 
