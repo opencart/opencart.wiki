@@ -31,7 +31,7 @@
 
 Description of class
 
-### get( string $key)
+### get($key)
 
 Description of method
 
