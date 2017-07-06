@@ -12,16 +12,29 @@
 
 ## Registry
 
-### __constuct
+### get
 
 Counts the number of items in the provided array.
 
-
-#### @param mixed[] $items
+#### @param string $key
 Array structure to count the elements of.
 
-#### @return int
+#### @param mixed[] $value
+Array structure to count the elements of.
+
+#### @return mixed[]
 Returns the number of elements.
+
+### set
+
+Counts the number of items in the provided array.
+
+#### @param string $key
+Array structure to count the elements of.
+
+#### @param mixed[] $value
+Array structure to count the elements of.
+
 
 ## Registry
 
