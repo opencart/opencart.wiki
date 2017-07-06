@@ -2,9 +2,12 @@
 * [Loader](#loader)
 * [Action](#action)
 
+## Registry
+
+
 Description of class
 
-# get($key)
+## get($key)
 
 Description of method
 
@@ -23,3 +26,23 @@ Array structure to count the elements of.
 
 #### @param mixed[] $value
 Array structure to count the elements of.n](#action)
+
+## Loader
+
+#### @param mixed[] $items
+Array structure to count the elements of.
+
+#### @return int
+Returns the number of elements.## Registry
+
+### __constuct
+
+Counts the number of items in the provided array.
+
+
+#### @param mixed[] $items
+Array structure to count the elements of.
+
+#### @return int
+Returns the number of elements.
+
