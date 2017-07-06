@@ -1,3 +1,5 @@
+The engine is under the system folder and stores all the critical components of the OpenCart framework that allow OpenCart to run. 
+
 * [Registry](#registry)
 * [Loader](#loader)
 * [Action](#action)
