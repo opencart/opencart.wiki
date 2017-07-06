@@ -23,8 +23,6 @@ All view/template files have the extension .tpl
 
 Line feeds are handled automatically by Git, the repo is managed using LF. When cloning all line feeds will be converted automatically to your native environment (CRLF for Windows, LF for Mac/Linux).
 
-***
-
 <a name="php-tags"/>
 
 ## PHP Tags
@@ -39,7 +37,6 @@ All PHP files must include a closing tag for versions before 2.0. PHP files in a
 ?>
 ```
 
-***
 <a name="indentation"/>
 
 ## Indentation
@@ -47,8 +44,6 @@ All PHP files must include a closing tag for versions before 2.0. PHP files in a
 PHP files must be indented using the TAB character. 4 space tabs are not supported.
 
 HTML in template files (.tpl) must be indented using 2 spaces, not 4 spaces or TABS. JavaScript must be indented using the TAB character.
-
-***
 
 <a name="spacing"/>
 
@@ -109,8 +104,6 @@ $var = 1;
 $var=1;
 ```
 
-***
-
 <a name="whitespace"/>
 
 ## Whitespace
@@ -118,8 +111,6 @@ $var=1;
 After any code, but before a new line - there should be no white space. The same is true for an empty line.
 
 After the closing PHP tag it is extremely important to remove any white space.
-
-***
 
 <a name="new-lines"/>
 
@@ -158,15 +149,11 @@ else
 {
 ```
 
-***
-
 <a name="file-naming"/>
 
 ## File naming
 
 All files should be in lower case and words separated by an underscore.
-
-***
 
 <a name="class-method-naming"/>
 
@@ -204,15 +191,11 @@ public function addExample()
 function addExample()
 ```
 
-***
-
 <a name="helper-naming"/>
 
 ## PHP Function (helpers) naming
 
 Helper function names should be lower case and an underscore used to separate words.
-
-***
 
 <a name="php-variable-naming"/>
 
@@ -234,8 +217,6 @@ $Var = 123;
 $newVar = 12345;
 ```
 
-***
-
 <a name="user-constants"/>
 
 ## User defined constants
@@ -253,8 +234,6 @@ define('MY_VAR', 'My constant string value');
 ```
 define('my_var', 'My constant string value');
 ```
-
-***
 
 <a name="php-constants"/>
 
@@ -274,8 +253,6 @@ $my_var = true;
 $my_var = TRUE;
 ```
 
-***
-
 <a name="html-css"/>
 
 ## HTML / CSS rules
@@ -292,8 +269,6 @@ class="my-class"
 ```
 class="my_class"
 ```
-
-***
 
 <a name="codesniffer"/>
 
