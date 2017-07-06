@@ -22,9 +22,9 @@ Var | Type | Description
 
 (mixed) Returns the number of elements.
 
-### set
+### set($key, $value)
 
-Description of methd
+Description of method
 
 #### Parameters:
 
@@ -33,7 +33,7 @@ Var | Type | Description
 **$key** |  string | structure to count the elements
 **$value** |  mixed | structure to count the elements
 
-#### Returns
+##### Returns
 
 (mixed) Returns the number of elements.
 
