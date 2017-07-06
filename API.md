@@ -6,9 +6,9 @@
 
 # Engine
 
-* registry
-* loader
-* action
+* [Registry](#registry)
+* [Loader](#loader)
+* [Action](#action)
 
 <a name="library" />
 
