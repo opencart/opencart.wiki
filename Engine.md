@@ -10,10 +10,16 @@ Description of class
 
 Description of method
 
-Parameters | Type | Description
+#### Parameters
+
+Var | Type | Description
 ------------ | ------------- | -------------
 **$key** |  (string) | structure to count the elements
-**Returns** | (mixed) | Returns the number of elements.
+
+
+#### Returns
+
+(mixed) Returns the number of elements.
 
 
 ### set
