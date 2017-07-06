@@ -3,7 +3,7 @@ This guide is to give you a better understanding of how to create extensions for
 * [Introduction](https://github.com/opencart/opencart/wiki)
 * [Coding Standards](https://github.com/opencart/opencart/wiki/Coding-Standards)
 * [OpenCart Structure](https://github.com/opencart/opencart/wiki/OpenCart-Structure)
-* [API](https://github.com/opencart/opencart/wiki/API)
+* API
   * [Engine](https://github.com/opencart/opencart/wiki/Engine)
   * [Library](https://github.com/opencart/opencart/wiki/Library)
   * [Helpers](https://github.com/opencart/opencart/wiki/Helpers)
