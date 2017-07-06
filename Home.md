@@ -1,4 +1,4 @@
-This guide is to give you a better understanding of how to create extensions for OpenCart.
+This guide is to give developers a better understanding of how to develop shopping cart systems using OpenCart.
  
 * [Introduction](https://github.com/opencart/opencart/wiki)
 * [Coding Standards](https://github.com/opencart/opencart/wiki/Coding-Standards)
