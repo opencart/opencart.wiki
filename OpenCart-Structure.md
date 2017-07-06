@@ -16,7 +16,7 @@ The bit in the middle where logic is used to choose which models to load and pus
 
 ## File Structure
 
-Each part of MVC is a different type of component so they need to be stored in separate folders.
+Each part of MVC is a different type of component so they need to be stored in separate directories. The language directory is for storing language files.
 
 **Admin**
 
@@ -41,9 +41,11 @@ Each part of MVC is a different type of component so they need to be stored in s
 * system/storage/
 
 ## Code Structure
-As well as
+Insidfe each 
 
 ### Controllers
+
+
 
 ControllerDirectoryFilename
  
@@ -56,7 +58,16 @@ So for example a blog extension structure maybe
 (Add Content)
  
 ### View
-(Add Content) 
+* catalog/controller/
+* catalog/language/
+* catalog/model/
+* admin/view/template
+
+* catalog/controller/
+* catalog/language/
+* catalog/model/
+* catalog/view/theme/template
+
 
 ### Config
 (Add Content) 
