@@ -15,7 +15,7 @@
 
 <a name="file-types"/>
 
-### File types & encoding
+## File types & encoding
 
 All PHP files with the exception of view/template files have the extension .php
 
