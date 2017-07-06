@@ -8,7 +8,7 @@ The engine is under the system folder and stores all the critical components of 
 
 Description of class
 
-#### get($key)
+#### `get($key)`
 
 Description of method
 
