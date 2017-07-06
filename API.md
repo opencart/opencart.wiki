@@ -33,12 +33,8 @@
 
 #### Parameters:
 
-Key 
- > for the corresponding.
-
-
-
-$key (string) - Array structure to count the elements of.
+ 
+ > @$Key (string) - structure to count the elements o
 
 #### Returns: (mixed) - Returns the number of elements.
 
