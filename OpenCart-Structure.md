@@ -24,7 +24,11 @@ Each part of MVC is a different type of component so they need to be stored in s
 * language/
 * model/
 * view/
- 
+* view/image/
+* view/stylesheets/
+* view/sass/
+* view/template/
+
 **Catalog**
 
 * controller/
@@ -41,7 +45,7 @@ Each part of MVC is a different type of component so they need to be stored in s
 * storage/
 
 ## Code Structure
-Insidfe each 
+Depending on the type of file being 
 
 ### Controllers
 
