@@ -20,25 +20,25 @@ Each part of MVC is a different type of component so they need to be stored in s
 
 **Admin**
 
-* admin/controller/
-* admin/language/
-* admin/model/
-* admin/view/
+* controller/
+* language/
+* model/
+* view/
  
 **Catalog**
 
-* catalog/controller/
-* catalog/language/
-* catalog/model/
-* catalog/view/
+* controller/
+* language/
+* model/
+* view/
 
 **System**
 
-* system/config/
-* system/engine/
-* system/helper/
-* system/library/
-* system/storage/
+* config/
+* engine/
+* helper/
+* library/
+* storage/
 
 ## Code Structure
 Insidfe each 
