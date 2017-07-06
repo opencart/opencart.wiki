@@ -7,7 +7,7 @@
 
 Description of class
 
-## get($key)
+### get($key)
 
 Description of method
 
