@@ -27,15 +27,16 @@
 
 # Engine
 
-
-
 ## Registry
 
 ### get
 
-Key for the corrasponsinge.
-
 #### Parameters:
+
+Key 
+ > for the corresponding.
+
+
 
 $key (string) - Array structure to count the elements of.
 
