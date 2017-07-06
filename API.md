@@ -33,20 +33,21 @@
 
 ### get
 
-Counts the number of items in the provided array.
+Key for the corrasponsinge.
 
-#### @param string $key
-Array structure to count the elements of.
+#### Parameters:
 
-#### @param mixed[] $value
-Array structure to count the elements of.
+$key (string) - Array structure to count the elements of.
 
-#### @return mixed[]
-Returns the number of elements.
+#### Returns: (mixed) - Returns the number of elements.
+
+Return type: bool
 
 ### set
 
 Counts the number of items in the provided array.
+
+#### Parameters:
 
 #### @param string $key
 Array structure to count the elements of.
