@@ -29,15 +29,14 @@
 
 ## Registry
 
-### get
+### get( string $key)
 
 >  Parameters:
 
-@$Key (string) - structure to count the elements o
+@$key (string) - structure to count the elements o
 
 > Returns: (mixed) - Returns the number of elements.
 
-Return type: bool
 
 ### set
 
