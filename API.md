@@ -29,7 +29,17 @@
 
 ## Registry
 
+Description of class
+
 ### get( string $key)
+
+Description of method
+
+Parameters | **$key** (string) - structure to count the elements o
+
+Returns | (mixed) - Returns the number of elements.
+
+
 
 >  Parameters:
 
