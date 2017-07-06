@@ -2,19 +2,19 @@ OpenCart structure is split into 2 separate applications. One is the catalog (st
 
 ## MVC Structure
 
-# Model
+### Model
 
 The functions for data storing, edited and retrieved. This can be done via a database, file, remote storing etc..
 
-# View
+### View
 
 In web based MVC the view is normally where the templates are stored.
 
-## Controller
+### Controller
 
 The bit in the middle where logic is used to choose which models to load and push the data into the view / template.
 
-# File Structure
+## File Structure
 
 Each part of MVC is a different type of component so they need to be stored in separate directories. The language directory is for storing language files.
 
