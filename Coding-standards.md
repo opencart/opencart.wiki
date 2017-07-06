@@ -27,7 +27,7 @@ Line feeds are handled automatically by Git, the repo is managed using LF. When 
 
 <a name="php-tags"/>
 
-### PHP Tags
+## PHP Tags
 
 Short PHP opening tags and ASP tags are not supported. The characters should be lowercase.
 
@@ -42,7 +42,7 @@ All PHP files must include a closing tag for versions before 2.0. PHP files in a
 ***
 <a name="indentation"/>
 
-### Indentation
+## Indentation
 
 PHP files must be indented using the TAB character. 4 space tabs are not supported.
 
@@ -52,7 +52,7 @@ HTML in template files (.tpl) must be indented using 2 spaces, not 4 spaces or T
 
 <a name="spacing"/>
 
-### Spacing
+## Spacing
 
 IF, WHILE, FOR etc should have a space before and after the brackets.
 
@@ -113,7 +113,7 @@ $var=1;
 
 <a name="whitespace"/>
 
-### Whitespace
+## Whitespace
 
 After any code, but before a new line - there should be no white space. The same is true for an empty line.
 
@@ -123,7 +123,7 @@ After the closing PHP tag it is extremely important to remove any white space.
 
 <a name="new-lines"/>
 
-### New Lines
+## New Lines
 
 Opening curly braces do not go onto a new line, they will always have a space before and be on the same line.
 
@@ -162,7 +162,7 @@ else
 
 <a name="file-naming"/>
 
-### File naming
+## File naming
 
 All files should be in lower case and words separated by an underscore.
 
@@ -170,7 +170,7 @@ All files should be in lower case and words separated by an underscore.
 
 <a name="class-method-naming"/>
 
-### Class & method naming
+## Class & method naming
 
 Class names and method names should be camel case.
 
@@ -208,7 +208,7 @@ function addExample()
 
 <a name="helper-naming"/>
 
-### PHP Function (helpers) naming
+## PHP Function (helpers) naming
 
 Helper function names should be lower case and an underscore used to separate words.
 
@@ -216,7 +216,7 @@ Helper function names should be lower case and an underscore used to separate wo
 
 <a name="php-variable-naming"/>
 
-### PHP variable naming
+## PHP variable naming
 
 PHP variables should be lower case and an underscore used to separate words.
 
@@ -238,7 +238,7 @@ $newVar = 12345;
 
 <a name="user-constants"/>
 
-### User defined constants
+## User defined constants
 
 User defined constants are set as upper case.
 
@@ -258,7 +258,7 @@ define('my_var', 'My constant string value');
 
 <a name="php-constants"/>
 
-### PHP constants
+## PHP constants
 
 These types of constant (true,false,null) are set as lower case
 
@@ -278,7 +278,7 @@ $my_var = TRUE;
 
 <a name="html-css"/>
 
-### HTML / CSS rules
+## HTML / CSS rules
 
 Class names and id's should be hyphenated and not use an underscore
 
@@ -297,7 +297,7 @@ class="my_class"
 
 <a name="codesniffer"/>
 
-### PHP CodeSniffer
+## PHP CodeSniffer
 
 There is a [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) standard here:
 https://github.com/opencart/opencart/tree/master/tests/phpcs/OpenCart
