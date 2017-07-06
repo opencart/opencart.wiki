@@ -4,7 +4,7 @@ The engine is under the system folder and stores all the critical components of 
 * [Loader](#loader)
 * [Action](#action)
 
-# Registry
+## Registry
 
 Description of class
 
@@ -12,7 +12,7 @@ Description of class
 
 Description of method
 
-### Parameters
+##### Parameters
 
 Var | Type | Description
 ------------ | ------------- | -------------
