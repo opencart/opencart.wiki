@@ -10,9 +10,49 @@
 * [Loader](#loader)
 * [Action](#action)
 
+## Registry
+
+### __constuct
+
+Counts the number of items in the provided array.
+
+
+#### @param mixed[] $items
+Array structure to count the elements of.
+
+#### @return int
+Returns the number of elements.
+
+## Registry
+
+### __constuct
+
+Counts the number of items in the provided array.
+
+## Loader
+
+#### @param mixed[] $items
+Array structure to count the elements of.
+
+#### @return int
+Returns the number of elements.## Registry
+
+### __constuct
+
+Counts the number of items in the provided array.
+
+
+#### @param mixed[] $items
+Array structure to count the elements of.
+
+#### @return int
+Returns the number of elements.
+
 <a name="library" />
 
 # Library
+
+Library classes are loaded with the engine loader
 
 * [Cache](#cache)
 * [Config](#config)
