@@ -31,12 +31,11 @@
 
 ### get
 
-#### Parameters:
+>  Parameters:
 
- 
- > @$Key (string) - structure to count the elements o
+@$Key (string) - structure to count the elements o
 
-#### Returns: (mixed) - Returns the number of elements.
+> Returns: (mixed) - Returns the number of elements.
 
 Return type: bool
 
