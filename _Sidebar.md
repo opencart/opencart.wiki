@@ -7,7 +7,6 @@ Overview
   * [Library](https://github.com/opencart/opencart/wiki/Library)
   * [Helpers](https://github.com/opencart/opencart/wiki/Helpers)
 * [Events System](https://github.com/opencart/opencart/wiki/Events-System)
-* [Events System](https://github.com/opencart/opencart/wiki/Events-System)
 * [Modification System](https://github.com/opencart/opencart/wiki/Modification-System)
 * [Extension System](https://github.com/opencart/opencart/wiki/Extension-System)
 * [Extension Building Tutorial](https://github.com/opencart/opencart/wiki/Extension-Building-Tutorial)
