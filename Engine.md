@@ -4,16 +4,17 @@
 
 ## Registry
 
-
 Description of class
 
 ### get($key)
 
 Description of method
 
-Parameters | **$key** (string) - structure to count the elements o
+Parameters | Type | Description
+------------ | ------------- | -------------
+**$key** |  (string) | structure to count the elements
+**Returns** | (mixed) | Returns the number of elements.
 
-Returns | (mixed) - Returns the number of elements.
 
 ### set
 
