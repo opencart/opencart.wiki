@@ -14,25 +14,28 @@ Description of method
 
 Var | Type | Description
 ------------ | ------------- | -------------
-**$key** |  (string) | structure to count the elements
+**$key** |  string | structure to count the elements
 
+#### Returns
+
+(mixed) Returns the number of elements.
+
+### set
+
+Description of methd
+
+#### Parameters:
+
+Var | Type | Description
+------------ | ------------- | -------------
+**$key** |  string | structure to count the elements
+**$value** |  mixed | structure to count the elements
 
 #### Returns
 
 (mixed) Returns the number of elements.
 
 
-### set
-
-Counts the number of items in the provided array.
-
-#### Parameters:
-
-#### @param string $key
-Array structure to count the elements of.
-
-#### @param mixed[] $value
-Array structure to count the elements of.n](#action)
 
 ## Loader
 
