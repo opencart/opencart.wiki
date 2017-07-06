@@ -45,14 +45,6 @@ Example file structure for OCMOD compressed files.
 
 All files under this directory will be uploaded to the to directory of your OpenCart installation.
 
-#### install.sql
-
-Add any create, drop, insert and update SQL quires here. Make sure each query ends with ;
-
-#### install.php
-
-If the modification requires any custom PHP code.
-
 #### install.xml
 
 The XML modification file.
