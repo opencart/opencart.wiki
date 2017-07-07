@@ -26,14 +26,20 @@ Controllers can be directly called by users visiting the web site and also be ac
 
 The route URL variable in the address bar will need to match up with the path of the controller being called.
 
-Example:
+###### Example
+
+URL
+
+```https://www.yourstore.com/index.php?route=account/login```
 
 Path to file
 
-catalog/controller/account/login.php
+```catalog/controller/account/login.php```
 
-URL variable
-`route=account/login`
+
+
+
+
 
 the last part of the rout will either be the file name or the 
 
