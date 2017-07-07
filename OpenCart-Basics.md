@@ -79,11 +79,6 @@ Models can be access directory in the code using:
 Please refer to the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) for the class API.
 
 
-
-
-
-
-
 ## File Structure
 
 The front and the admin are spit into two separate folders. 
@@ -124,8 +119,6 @@ So
 
 ### Views
 
-#### Admin
-
 * view/
 * view/image/
 * view/stylesheets/
@@ -142,7 +135,17 @@ So
 * library/
 * storage/
 
+### config
 
+### engine
+
+The engine is under the system folder and stores all the critical components of the OpenCart framework that allow OpenCart to run. 
+
+### helper
+
+### library
+
+storage
 
 ## Code Structure
 Depending on the type of file being 
