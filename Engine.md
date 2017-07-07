@@ -1,4 +1,4 @@
-The engine is under the system folder and stores all the critical components of the OpenCart framework that allow OpenCart to run. 
+
 
 * [Registry](#registry)
 * [Loader](#loader)
@@ -8,9 +8,26 @@ The engine is under the system folder and stores all the critical components of 
 
 A basic container class with only set and get methods to store library objects.
 
+There is no need to use the registry class directly with controllers as  is available via the controller and models.
+
+###### Example
+
+`$this->registry->get('cache')->get('products');`
+
+is the same as 
+
+$this->cache->get('products');
+
+$this->registry->get('cache')->get('products');
+
+$this->cache->get('products');
+ 
+
 #### `get($key)`
 
 Description of method
+
+
 
 Parameters | Type | Description
 ------------ | ------------- | -------------
