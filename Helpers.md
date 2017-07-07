@@ -4,7 +4,6 @@ Description of helpers
   * [BBCode](#bbcode) 
   * [UTF8](#utf8)
 
-## General
 
 ## General
 
