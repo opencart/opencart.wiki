@@ -20,25 +20,17 @@ The bit in the middle where logic is used to choose which models to load and pus
 
 The front and the admin are spit into two separate folders. 
 
-* admin
-* catalog
+* admin/
+* catalog/
 
-Each of these directories you will find the MVC folders + language folder. This so each of the MVC compoents are sopearted into 
+In both of these directories you will find the controller, model, view + a language folder.
 
-* controller
-* language
-* model
-* view
-
-## Admin**
-
-* **controller** - admin controller files
+* controller/
 * language/
 * model/
+* view/
 
-
-
-folder part of MVC is a different type of component so they need to be stored in separate directories.
+This so each of component that makes up the opencart application can be easily managed.
 
 ### Controllers
 
@@ -77,9 +69,6 @@ folder part of MVC is a different type of component so they need to be stored in
 * storage/
 
 ## File Structure
-
-
-
 
 
 ## Code Structure
