@@ -24,7 +24,7 @@ Caching of processed data.
 
 * `__constuct(string $adaptor, [int $expire = 3600])`
 * `(mixed) get(string $key)` - Gets the cache data by key
-* `set(string $key, mixed $value)` - Sets a cache key
+* `set(string $key, mixed $value)` - Caches data using a key
 * `delete(string $key)` - Deletes the cache by key
 
 <a name="config" />
