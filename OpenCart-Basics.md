@@ -37,6 +37,20 @@ In the two application directories you will find the controller, model, view and
 
 ### Controllers
 
+* admin/controller/**
+* admin/language/
+* admin/model/
+* admin/view/
+
+* catalog/
+* **catalog/controller/**
+* catalog/language/
+* catalog/model/
+* catalog/view/
+
+
+
+
 ### Languages
 
 Language directories must be named ISO code in lowercase.
