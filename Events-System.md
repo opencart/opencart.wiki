@@ -1,4 +1,4 @@
-**(Work in progress)**
+**(Still working on the documentation)**
 
 ## What are events?
 In 2.2+ we have added a new events system, these are hooks that can be called before and after events such as a controller method call, model method call or templates being loaded. They give the ability to manipulate the input method parameters and returned output.
