@@ -32,8 +32,11 @@ is the same as
 * `__construct(string $registry)` - Gets the cache data by key
 * `controller(string $key, object $value)` - Caches data using a key
 * `model(string $key)` - Deletes the cache by key
-* `model(string $key)` - Deletes the cache by key
-* `model(string $key)` - Deletes the cache by key
+* `view(string $key)` - Deletes the cache by key
+* `library(string $key)` - Deletes the cache by key
+* `helper(string $key)` - Deletes the cache by key
+* `config(string $key)` - Deletes the cache by key
+* `language(string $key)` - Deletes the cache by key
 
 The loader class is for loading the different components of the OpenCart framework.
 
