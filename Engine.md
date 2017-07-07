@@ -6,6 +6,8 @@
 
 ## Registry
 
+### Description
+
 A basic container class with only set and get methods to store library objects.
 
 There is no need to use the registry class directly with controllers as  is available via the controller and models.
@@ -23,9 +25,15 @@ $this->registry->get('cache')->get('products');
 $this->cache->get('products');
  
 
-#### `get($key)`
+#### `Registry::get`
+
+`public static mixed Registry::get ( string $key )`
 
 Description of method
+
+##### Parameters
+
+
 
 
 
