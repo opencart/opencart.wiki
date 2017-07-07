@@ -32,11 +32,21 @@ In both of these directories you will find the controller, model, view and a lan
 
 ### Controllers
 
-Controllers are the directly called by users visiting the web site. The In each folder that 
+Controllers are the directly called by users visiting the web site. The route URL variable in the address bar will need to match the first sub directory.
 
-`route=common/home`
+Example:
 
-* controller/common/home.php
+Path to file
+
+catalog/controller/account/login.php
+
+URL variable
+`route=account/login`
+
+the last part of the rout will either be the file name or the 
+
+So 
+
 
 `route=product/product`
 
