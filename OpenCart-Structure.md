@@ -2,11 +2,11 @@ OpenCart structure is split into 2 separate applications. One is the catalog (st
 
 ## MVC Structure
 
-MVC is basically the splitting of the data, logic and UI into parts of the code to make building application more structured and easier to manage.
+MVC is basically the splitting of the data, logic and UI into separate parts to make building applications more structured and easier to manage.
 
 ### Model
 
-The functions for data storing, edited and retrieved. This can be done via a database, file, remote storing etc..
+The functions for data storing, editing and retrieval. This can be done via a database, file, remote storing etc..
 
 ### View
 
