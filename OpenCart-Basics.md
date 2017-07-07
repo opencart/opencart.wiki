@@ -28,6 +28,24 @@ The bit in the middle where logic is used to choose which models to load and pus
 
 ## File Structure
 
+* admin/ 
+* admin/controller/
+* admin/language/
+* admin/model/
+* admin/view/
+* catalog/
+* catalog/controller/
+* catalog/language/
+* catalog/model/
+* catalog/view/
+* system/
+* system/config/
+* system/engine/
+* system/helper/
+* system/library/
+* system/storage/
+
+
 The front and the admin are spit into two separate folders and the shared library folder. 
 
 * admin - Administration Area
