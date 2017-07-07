@@ -1,11 +1,11 @@
 OpenCart structure is split into 2 separate applications. One is the catalog (store front) and admin (administration). Each application structure is based on the Model View Controller [(MVC) paradigm](https://en.wikipedia.org/wiki/Model-view-controller) and includes a shared library.
 
-* [MVC Structure](#MVC-Structure)
-* [File Structure](#File-Structure)
-* [Code Structure](#Code-Structure)
+* [MVC Structure](#mvc-structure)
+* [File Structure](#file-structure)
+* [Code Structure](#code-structure)
 * [Loading](#Loading)
 
-<a href="MVC-Structure" />
+<a name="mvc-Structure" />
 
 ## MVC Structure
 
@@ -24,7 +24,7 @@ In web based MVC the view is normally where the templates are stored.
 The bit in the middle where logic is used to choose which models to load and push the data into the view / template.
 
 
-<a href="File-Structure" />
+<a name="File-Structure" />
 
 ## File Structure
 
@@ -81,7 +81,7 @@ The engine is under the system folder and stores all the critical components of 
 
 ### storage
 
-<a href="Code-Structure" />
+<a name="Code-Structure" />
 
 ## Code Structure
 Depending on the type of file being 
@@ -148,7 +148,7 @@ $_['error_custom_field'] = '%s required!';
 ### Helpers
 (Add Content) 
 
-<a href="Loading" />
+<a name="Loading" />
 
 ## Loading
 
