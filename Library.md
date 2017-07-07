@@ -16,24 +16,16 @@ Library classes are loaded with the [engine loader](https://github.com/opencart/
 * [Template](#template)
 * [URL](#url)
 
-
-
-
 <a name="cache" />
 
 ## Cache
 
-cache class is for caching of processed data.
+Cache Class is for caching of processed data.
 
-* `__constuct(string $adaptor, [int $expire = 3600])` - Counts the number of items in the provided array.
-
-* `(mixed) get(string $key)` - Counts the number of items in the provided array.
-
-* `set(string $key, mixed $value)` - Counts the number of items in the provided array.
-
-* `delete(string $key)` - Counts the number of items in the provided array.
-
-
+* `__constuct(string $adaptor, [int $expire = 3600])`
+* `(mixed) get(string $key)` - Gets the cache data by key
+* `set(string $key, mixed $value)` - Sets a cache key
+* `delete(string $key)` - Deletes the cache by key
 
 <a name="config" />
 
