@@ -20,6 +20,27 @@ The bit in the middle where logic is used to choose which models to load and pus
 
 Its important to understand about how parts of the OpenCart system are loaded before describing the file structure and coding structure.
 
+Controllers can be directly called by users visiting the web site and also be accessed via the code using the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader).
+
+### Page Loading
+
+The route URL variable in the address bar will need to match the first sub directory.
+
+Example:
+
+Path to file
+
+catalog/controller/account/login.php
+
+URL variable
+`route=account/login`
+
+the last part of the rout will either be the file name or the 
+
+So 
+
+### Code Loading
+
 The [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) is used to load the different components of opencart. Only the library classes can be auto loaded upon [Object Initialization](http://php.net/manual/en/language.types.object.php).
 
 ###### Example Controller load:
@@ -44,9 +65,7 @@ Models can be access directory in the code using:
 
 Please refer to the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) for the class API.
 
-### Page loading
 
-Controllers can be directly called by users visiting the web site and also be accessed via the code using the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader).
 
 
 
