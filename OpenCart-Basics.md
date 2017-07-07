@@ -28,22 +28,15 @@ The bit in the middle where logic is used to choose which models to load and pus
 
 ## File Structure
 
-
-* catalog/
-* catalog/controller/
-* catalog/language/
-* catalog/model/
-* catalog/view/
-
 The front and the admin are spit into two separate folders and the shared library folder. 
 
 * admin - Administration Area
 * catalog - Store Front
 * system - Shared System Files
 
-In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
-
 ### Administration
+
+In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
 
 * controller/
 * language/
@@ -56,10 +49,11 @@ In the two application directories you will find the controller, model, view and
 
 ### Store Font
 
-* controller/
-* admin/language/
-* admin/model/
-* admin/view/
+* catalog/
+* catalog/controller/
+* catalog/language/
+* catalog/model/
+* catalog/view/
 
 
 
