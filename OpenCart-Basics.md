@@ -5,7 +5,8 @@ OpenCart structure is split into 2 separate applications. One is the catalog (st
 * [Code Structure](#Code-Structure)
 * [Loading](#Loading)
 
-<a href="mvc" />
+<a href="MVC-Structure" />
+
 ## MVC Structure
 
 MVC is basically the splitting of the data, logic and UI into separate parts to make building applications more structured and easier to manage.
@@ -23,6 +24,7 @@ In web based MVC the view is normally where the templates are stored.
 The bit in the middle where logic is used to choose which models to load and push the data into the view / template.
 
 
+<a href="File-Structure" />
 
 ## File Structure
 
@@ -78,6 +80,8 @@ The engine is under the system folder and stores all the critical components of 
 ### library
 
 ### storage
+
+<a href="Code-Structure" />
 
 ## Code Structure
 Depending on the type of file being 
@@ -144,6 +148,8 @@ $_['error_custom_field'] = '%s required!';
 ### Helpers
 (Add Content) 
 
+<a href="Loading" />
+
 ## Loading
 
 Its important to understand about how parts of the OpenCart system are loaded before describing the file structure and coding structure.
@@ -173,6 +179,7 @@ Path to controller method
 the last part of the route will either be the file name or the 
 
 So 
+
 
 ### Code Loading
 
