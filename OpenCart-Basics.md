@@ -81,10 +81,11 @@ Please refer to the [loader class](https://github.com/opencart/opencart/wiki/Eng
 
 ## File Structure
 
-The front and the admin are spit into two separate folders. 
+The front and the admin are spit into two separate folders and the shared library folder. 
 
 * admin/
 * catalog/
+* system/
 
 In both of these directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
 
@@ -94,24 +95,6 @@ In both of these directories you will find the controller, model, view and a lan
 * view/
 
 ### Controllers
-
-The route URL variable in the address bar will need to match the first sub directory.
-
-Example:
-
-Path to file
-
-catalog/controller/account/login.php
-
-URL variable
-`route=account/login`
-
-the last part of the rout will either be the file name or the 
-
-So 
-
-
-`route=product/product`
 
 ### Languages
 
