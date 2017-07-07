@@ -36,12 +36,12 @@ The [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) is u
 
 `$this->load->library('directory/filename');`
 
-### URL
+### Page loading
 
 Controllers can be directly called by users visiting the web site and also be accessed via the code using the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader).
 
 
-$load->model 
+
 
 
 ## File Structure
