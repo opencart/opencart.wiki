@@ -6,7 +6,7 @@ The engine is under the system folder and stores all the critical components of 
 
 ## Registry
 
-Description of class
+A basic container class with only set and get methods to store library objects.
 
 #### `get($key)`
 
@@ -14,9 +14,9 @@ Description of method
 
 ##### Parameters
 
-Var | Type | Description
+Parameters | Type | Description
 ------------ | ------------- | -------------
-**$key** |  string | structure to count the elements
+**$key** |  string | key to get 
 
 ##### Returns
 
