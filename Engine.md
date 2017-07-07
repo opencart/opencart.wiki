@@ -20,7 +20,7 @@ Parameters | Type | Description
 
 (mixed) Returns the number of elements.
 
-#### set($key, $value)
+#### `set($key, $value)`
 
 Description of method
 
