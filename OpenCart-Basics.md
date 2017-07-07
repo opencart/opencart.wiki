@@ -23,7 +23,6 @@ In web based MVC the view is normally where the templates are stored.
 
 The bit in the middle where logic is used to choose which models to load and push the data into the view / template.
 
-
 <a name="File-Structure" />
 
 ## File Structure
@@ -38,7 +37,13 @@ The front and the admin are spit into two separate folders and the shared librar
 
 In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
 
-* controller/
+### Controllers
+
+for the admin 
+
+
+
+
 * language/
 * model/
 * view/
