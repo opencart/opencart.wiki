@@ -18,7 +18,27 @@ The bit in the middle where logic is used to choose which models to load and pus
 
 ## File Structure
 
-Each part of MVC is a different type of component so they need to be stored in separate directories.
+The front and the admin are spit into two separate folders. 
+
+* admin
+* catalog
+
+Each of these directories you will find the MVC folders + language folder. This so each of the MVC compoents are sopearted into 
+
+* controller
+* language
+* model
+* view
+
+## Admin**
+
+* **controller** - admin controller files
+* language/
+* model/
+
+
+
+folder part of MVC is a different type of component so they need to be stored in separate directories.
 
 ### Controllers
 
@@ -46,10 +66,7 @@ Each part of MVC is a different type of component so they need to be stored in s
 
 **Catalog**
 
-* controller/
-* language/
-* model/
-* view/
+
 
 **System**
 
