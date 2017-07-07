@@ -38,17 +38,11 @@ Path to file
 
 ***
 
-
-
 Path to controller method
 
 ###### Example
 
 the last part of the route will either be the file name or the 
-
-
-
-
 
 So 
 
@@ -87,12 +81,20 @@ The front and the admin are spit into two separate folders and the shared librar
 * catalog/
 * system/
 
-In both of these directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
+In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
 
 * controller/
 * language/
 * model/
 * view/
+
+Under the system folder 
+
+* config/
+* engine/
+* helper/
+* library/
+* storage/
 
 ### Controllers
 
@@ -112,11 +114,7 @@ In both of these directories you will find the controller, model, view and a lan
 
 **System**
 
-* config/
-* engine/
-* helper/
-* library/
-* storage/
+
 
 ### config
 
@@ -128,7 +126,7 @@ The engine is under the system folder and stores all the critical components of 
 
 ### library
 
-storage
+### storage
 
 ## Code Structure
 Depending on the type of file being 
