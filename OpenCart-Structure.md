@@ -56,12 +56,15 @@ ControllerDirectoryFilename
 So for example a blog extension structure maybe
 
 ### Models
+
 (Add Content)
 
 ### Language
-(Add Content)
+
+Language files are basically just arrays and are broken into a few different parts.
  
 ### View
+
 * catalog/controller/
 * catalog/language/
 * catalog/model/
