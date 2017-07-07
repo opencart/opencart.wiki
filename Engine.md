@@ -12,8 +12,6 @@ A basic container class with only set and get methods to store library objects.
 
 Description of method
 
-##### Parameters
-
 Parameters | Type | Description
 ------------ | ------------- | -------------
 **$key** |  string | key to get 
