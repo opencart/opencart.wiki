@@ -20,48 +20,11 @@ There is no need to use the registry class directly with controllers as is avail
 
 is the same as 
 
-$this->cache->get('products');
+`$this->cache->get('products');`
 
-$this->registry->get('cache')->get('products');
+`$this->registry->get('cache')->get('products');`
 
-$this->cache->get('products');
- 
-
-#### `Registry::get`
-
-`public static mixed Registry::get ( string $key )`
-
-Description of method
-
-##### Parameters
-
-
-
-
-
-Parameters | Type | Description
------------- | ------------- | -------------
-**$key** |  string | key to get 
-
-##### Returns
-
-(mixed) Returns the number of elements.
-
-#### `set($key, $value)`
-
-Description of method
-
-##### Parameters:
-
-Var | Type | Description
------------- | ------------- | -------------
-**$key** |  string | structure to count the elements
-**$value** |  mixed | structure to count the elements
-
-##### Returns
-
-(mixed) Returns the number of elements.
-
+`$this->cache->get('products');`
 
 
 ## Loader
