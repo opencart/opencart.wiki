@@ -28,8 +28,8 @@ The bit in the middle where logic is used to choose which models to load and pus
 
 ## File Structure
 
-* admin/ 
-* admin/controller/
+* **admin/** - Administration Area
+** admin/controller/
 * admin/language/
 * admin/model/
 * admin/view/
