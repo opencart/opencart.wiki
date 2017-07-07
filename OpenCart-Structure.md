@@ -40,11 +40,6 @@ Controllers are the directly called by users visiting the web site. The In each 
 
 `route=product/product`
 
-
-
-
-
-
 ### Languages
 
 ### Models
@@ -59,17 +54,7 @@ Controllers are the directly called by users visiting the web site. The In each 
 * view/sass/
 * view/template/
 
-
-## Admin**
-
-* **controller** - admin controller files
-* language/
-* model/
-
-
 **Catalog**
-
-
 
 **System**
 
