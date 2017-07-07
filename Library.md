@@ -23,28 +23,17 @@ Library classes are loaded with the [engine loader](https://github.com/opencart/
 
 ## Cache
 
-### __constuct
+cache class is for caching of processed data.
 
-Counts the number of items in the provided array.
+* `__constuct(string $adaptor, [int $expire = 3600])` - Counts the number of items in the provided array.
 
+* `(mixed) get(string $key)` - Counts the number of items in the provided array.
 
-#### @param mixed[] $items
-Array structure to count the elements of.
+* `set(string $key, mixed $value)` - Counts the number of items in the provided array.
 
-#### @return int
-Returns the number of elements.
-
+* `delete(string $key)` - Counts the number of items in the provided array.
 
 
-
-
-### get
-
-Counts the number of items in the provided array.
-
-@param mixed[] $items Array structure to count the elements of.
-
-@return int Returns the number of elements
 
 <a name="config" />
 
