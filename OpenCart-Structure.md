@@ -16,6 +16,18 @@ In web based MVC the view is normally where the templates are stored.
 
 The bit in the middle where logic is used to choose which models to load and push the data into the view / template.
 
+## Loading
+
+Its important to understand about how parts of the OpenCart system are loaded before describing the file structure and coding structure.
+
+### Controllers
+
+Controllers can be directly called by users visiting the web site and also be accessed via .
+
+
+
+
+
 ## File Structure
 
 The front and the admin are spit into two separate folders. 
@@ -142,6 +154,3 @@ Language files are basically just arrays and are broken into a few different par
 
 ### Helpers
 (Add Content) 
-
-## Loading
-(Add Content)
