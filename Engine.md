@@ -29,22 +29,8 @@ is the same as
 
 ## Loader
 
-#### @param mixed[] $items
-Array structure to count the elements of.
+The loader class is for loading the different components of the OpenCart framework.
 
-#### @return int
-Returns the number of elements.## Registry
-
-### __constuct
-
-Counts the number of items in the provided array.
-
-
-#### @param mixed[] $items
-Array structure to count the elements of.
-
-#### @return int
-Returns the number of elements.
 
 ## Action
 
