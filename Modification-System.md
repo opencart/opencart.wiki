@@ -26,11 +26,11 @@ https://github.com/vqmod/vqmod/wiki/Scripting
 
 ## OCMOD Files
 
-OCMOD files can be upload via the opencart admin under:
+OCMOD files can be uploaded via the opencart admin under:
 
-Extensions / Extension Installer
+Extensions / Installer
 
-For a OCMOD file to be uploaded the file extension must be either .ocmod.zip. This is to avoid none OCMOD files from being uploaded to a store users admin.
+For a OCMOD file to be uploaded the file extension must be .ocmod.zip. This is to avoid none OCMOD files from being uploaded to a store users admin.
 
 ### File Structure
 
@@ -103,7 +103,7 @@ also allows braces
 <file path="system/{engine,library}/{action,loader,config,language}*.php">
 ```
 
-please note that all file paths must start with either admin, catalog or system. you can also use wildcard *
+Please note that all file paths must start with either admin, catalog or system. You can also use wildcard `*` to search multiple directories and files.
 
 #### Search
 
