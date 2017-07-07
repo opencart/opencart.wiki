@@ -20,11 +20,11 @@ The bit in the middle where logic is used to choose which models to load and pus
 
 Its important to understand about how parts of the OpenCart system are loaded before describing the file structure and coding structure.
 
-Controllers can be directly called by users visiting the web site and also be accessed via the code using the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader).
-
 ### Page Loading
 
-The route URL variable in the address bar will need to match the first sub directory.
+Controllers can be directly called by users visiting the web site and also be accessed via the code using the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader).
+
+The route URL variable in the address bar will need to match up with the path of the controller being called.
 
 Example:
 
