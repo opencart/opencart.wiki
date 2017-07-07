@@ -20,7 +20,7 @@ Each part of MVC is a different type of component so they need to be stored in s
 
 **Admin**
 
-* controller/
+* **controller/** - admin controller files
 * language/
 * model/
 * view/
