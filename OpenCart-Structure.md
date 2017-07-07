@@ -32,7 +32,7 @@ In both of these directories you will find the controller, model, view and a lan
 
 ### Controllers
 
-Controllers are the directly called by users visiting the web site. The route URL variable in the address bar will need to match the first sub directory.
+The route URL variable in the address bar will need to match the first sub directory.
 
 Example:
 
