@@ -20,12 +20,18 @@ The bit in the middle where logic is used to choose which models to load and pus
 
 Its important to understand about how parts of the OpenCart system are loaded before describing the file structure and coding structure.
 
+There are two types of methods [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) is used to load the different components of opencart.
+
+For library classes you can use the loader or initalite a class directory.
+
+There are two types of methods  
+
 ### Controllers
 
-Controllers can be directly called by users visiting the web site and also be accessed via .
+Controllers can be directly called by users visiting the web site and also be accessed via the code using the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader).
 
 
-
+$load->model 
 
 
 ## File Structure
