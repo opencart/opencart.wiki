@@ -56,3 +56,6 @@ Array structure to count the elements of.
 #### @return int
 Returns the number of elements.
 
+## Action
+
+Action classes are used to load controllers.
