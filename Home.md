@@ -2,7 +2,7 @@ This guide is to give developers a better understanding of how to develop shoppi
  
 * [Introduction](https://github.com/opencart/opencart/wiki)
 * [Coding Standards](https://github.com/opencart/opencart/wiki/Coding-Standards)
-* [OpenCart Structure](https://github.com/opencart/opencart/wiki/OpenCart-Structure)
+* [OpenCart Basics](https://github.com/opencart/opencart/wiki/OpenCart-Basics)
 * API
   * [Engine](https://github.com/opencart/opencart/wiki/Engine)
   * [Library](https://github.com/opencart/opencart/wiki/Library)
