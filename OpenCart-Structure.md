@@ -129,7 +129,6 @@ So
 * library/
 * storage/
 
-## File Structure
 
 
 ## Code Structure
