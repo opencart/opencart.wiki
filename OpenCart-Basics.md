@@ -37,24 +37,11 @@ In the two application directories you will find the controller, model, view and
 
 ### Controllers
 
-* admin/controller/**
-* admin/language/
-* admin/model/
-* admin/view/
-
-* catalog/
-* **catalog/controller/**
-* catalog/language/
-* catalog/model/
-* catalog/view/
-
-
-
-
-
 ### Languages
 
-The language directory must be named [Web browser language identification codes](http://www.metamodpro.com/browser-language-codes) in lowercase.
+OpenCart tries to detect the language your browser is using even if the database is down it will use the directory name to see
+
+The language directory should be named after [Web browser language identification codes](http://www.metamodpro.com/browser-language-codes) in lowercase. 
 
 
 Language|Code|Language|Code|Language|Code
@@ -76,7 +63,16 @@ Albanian|sq
 
 
 
+* admin/controller/**
+* admin/language/
+* admin/model/
+* admin/view/
 
+* catalog/
+* **catalog/controller/**
+* catalog/language/
+* catalog/model/
+* catalog/view/
 
 
 for the admin 
