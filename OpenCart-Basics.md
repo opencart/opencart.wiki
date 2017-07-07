@@ -1,5 +1,10 @@
 OpenCart structure is split into 2 separate applications. One is the catalog (store front) and admin (administration). Each application structure is based on the Model View Controller [(MVC) paradigm](https://en.wikipedia.org/wiki/Model-view-controller) and includes a shared library.
 
+* MVC Structure
+* File Structure
+* Code Structure
+* Loading
+
 ## MVC Structure
 
 MVC is basically the splitting of the data, logic and UI into separate parts to make building applications more structured and easier to manage.
@@ -16,61 +21,6 @@ In web based MVC the view is normally where the templates are stored.
 
 The bit in the middle where logic is used to choose which models to load and push the data into the view / template.
 
-## Loading
-
-Its important to understand about how parts of the OpenCart system are loaded before describing the file structure and coding structure.
-
-### Page Loading
-
-Controllers can be directly called by users visiting the web site and also be accessed via the code using the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader).
-
-The route URL variable in the address bar will need to match up with the path of the controller being called.
-
-###### Example
-
-URL
-
-https://www.yourstore.com/index.php?route=account/login
-
-Path to file
-
-/catalog/controller/account/login.php
-
-***
-
-Path to controller method
-
-###### Example
-
-the last part of the route will either be the file name or the 
-
-So 
-
-### Code Loading
-
-The [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) is used to load the different components of OpenCart. Only the library classes can be auto loaded upon [Object Initialization](http://php.net/manual/en/language.types.object.php).
-
-###### Example Controller load:
-
-`$this->load->controller('directory/filename');`
-
-###### Example Model load:
-
-`$this->load->model('directory/filename');`
-
-Models can be access directory in the code using:
-
-`$this->load->model('directory/filename');`
-
-`$this->load->view('directory/filename');`
-
-`$this->load->helper('directory/filename');`
-
-`$this->load->language('directory/filename');`
-
-`$this->load->config('filename');`
-
-Please refer to the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) for the class API.
 
 
 ## File Structure
@@ -192,3 +142,59 @@ $_['error_custom_field'] = '%s required!';
 
 ### Helpers
 (Add Content) 
+
+## Loading
+
+Its important to understand about how parts of the OpenCart system are loaded before describing the file structure and coding structure.
+
+### Page Loading
+
+Controllers can be directly called by users visiting the web site and also be accessed via the code using the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader).
+
+The route URL variable in the address bar will need to match up with the path of the controller being called.
+
+###### Example
+
+URL
+
+https://www.yourstore.com/index.php?route=account/login
+
+Path to file
+
+/catalog/controller/account/login.php
+
+***
+
+Path to controller method
+
+###### Example
+
+the last part of the route will either be the file name or the 
+
+So 
+
+### Code Loading
+
+The [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) is used to load the different components of OpenCart. Only the library classes can be auto loaded upon [Object Initialization](http://php.net/manual/en/language.types.object.php).
+
+###### Example Controller load:
+
+`$this->load->controller('directory/filename');`
+
+###### Example Model load:
+
+`$this->load->model('directory/filename');`
+
+Models can be access directory in the code using:
+
+`$this->load->model('directory/filename');`
+
+`$this->load->view('directory/filename');`
+
+`$this->load->helper('directory/filename');`
+
+`$this->load->language('directory/filename');`
+
+`$this->load->config('filename');`
+
+Please refer to the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) for the class API.
