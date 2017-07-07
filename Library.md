@@ -20,7 +20,7 @@ Library classes are loaded with the [engine loader](https://github.com/opencart/
 
 ## Cache
 
-Cache Class is for caching of processed data.
+Caching of processed data.
 
 * `__constuct(string $adaptor, [int $expire = 3600])`
 * `(mixed) get(string $key)` - Gets the cache data by key
