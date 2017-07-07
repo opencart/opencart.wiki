@@ -22,7 +22,21 @@ Its important to understand about how parts of the OpenCart system are loaded be
 
 The [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) is used to load the different components of opencart. Only the library classes can be auto loaded upon [Object Initialization](http://php.net/manual/en/language.types.object.php).
 
-There are two types of methods  
+###### Example:
+
+`$this->load->controller('directory/filename');`
+
+`$this->load->model('directory/filename');`
+
+`$this->load->view('directory/filename');`
+
+`$this->load->helper('directory/filename');`
+
+`$this->load->language('directory/filename');`
+
+`$this->load->library('directory/filename');`
+
+
 
 ### Controllers
 
