@@ -6,9 +6,12 @@
 
 ## Registry
 
-### Description
-
 A basic container class with only set and get methods to store library objects.
+
+* `__constuct(string $adaptor, [int $expire = 3600])`
+* `get(string $key) : (mixed)` - Gets the cache data by key
+* `set(string $key, mixed $value)` - Caches data using a key
+* `delete(string $key)` - Deletes the cache by key
 
 There is no need to use the registry class directly with controllers as  is available via the controller and models.
 
