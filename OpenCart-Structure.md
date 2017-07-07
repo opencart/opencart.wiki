@@ -23,7 +23,7 @@ The front and the admin are spit into two separate folders.
 * admin/
 * catalog/
 
-In both of these directories you will find the controller, model, view + a language folder. This so each of component that makes up the OpenCart application can be easily managed.
+In both of these directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
 
 * controller/
 * language/
@@ -31,6 +31,17 @@ In both of these directories you will find the controller, model, view + a langu
 * view/
 
 ### Controllers
+
+Controllers are the directly called by users visiting the web site. The In each folder that 
+
+`route=common/home`
+
+* controller/common/home.php
+
+`route=product/product`
+
+
+
 
 
 
