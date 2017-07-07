@@ -18,16 +18,29 @@ The bit in the middle where logic is used to choose which models to load and pus
 
 Each part of MVC is a different type of component so they need to be stored in separate directories.
 
-**Admin**
+### Controllers
 
-* **controller/** - admin controller files
-* language/
-* model/
+### Languages
+
+### Models
+
+### Views
+
+#### Admin
+
 * view/
 * view/image/
 * view/stylesheets/
 * view/sass/
 * view/template/
+
+
+## Admin**
+
+* **controller** - admin controller files
+* language/
+* model/
+
 
 **Catalog**
 
@@ -43,6 +56,12 @@ Each part of MVC is a different type of component so they need to be stored in s
 * helper/
 * library/
 * storage/
+
+## File Structure
+
+
+
+
 
 ## Code Structure
 Depending on the type of file being 
