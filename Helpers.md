@@ -6,14 +6,19 @@ Description of helpers
 
 
 ## General
+Description of General
 
 token();
 
 ## BBCode
 
+Description of General
+
 bbcode_decode
 
 ## UTF8
+
+Description of UTF8
 
 utf8_strlen
 
