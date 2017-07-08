@@ -42,7 +42,7 @@ The front and the admin are spit into two separate folders and the shared librar
 * catalog - Store Front
 * system - Shared System Files
 
-![alt text](http://docs.opencart.com/image/mvcl.png "OpenCart MVC")
+![alt text](http://docs.opencart.com/image/file_struct.png "File Structure")
 
 
 ### Application
