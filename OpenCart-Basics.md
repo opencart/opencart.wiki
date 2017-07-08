@@ -82,14 +82,13 @@ The route URL variable in the address bar will need to match up with the path of
 ###### Example
 
 URL
-
+```
 https://www.yourstore.com/index.php?route=account/login
-
+```
 Path to file
-
+```
 /catalog/controller/account/login.php
-
-***
+```
 
 Path to controller method
 
