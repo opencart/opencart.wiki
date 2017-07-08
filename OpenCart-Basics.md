@@ -89,14 +89,17 @@ Under the system folder
 
 ## Components
 
-Description 
+Components Description 
 
 ### Controllers
 
-Description 
+Controller Description 
 
 #### Code Structure
 
+ControllerDirectoryFilename
+ 
+So for example a blog extension structure maybe
 
 
 ### Languages
@@ -112,6 +115,32 @@ Afrikaans|af|Croatian|hr|Greek|el
 Albanian|sq			
 
 #### Code Structure
+
+Language files are basically just arrays and are broken into a few different parts.
+
+###### Example:
+
+``<?php
+// Heading``
+$_['heading_title']      = 'My Heading';
+
+// Text
+``$_['text_account']       = 'General ';
+
+// Entry``
+$_['entry_firstname']    = 'First Name';
+$_['entry_lastname']     = 'Last Name';
+$_['entry_email']        = 'E-Mail';
+$_['entry_telephone']    = 'Telephone';
+
+// Error
+$_['error_exists']       = 'Warning: E-Mail address is already registered!';
+$_['error_firstname']    = 'First Name must be between 1 and 32 characters!';
+$_['error_lastname']     = 'Last Name must be between 1 and 32 characters!';
+$_['error_email']        = 'E-Mail Address does not appear to be valid!';
+$_['error_telephone']    = 'Telephone must be between 3 and 32 characters!';
+$_['error_custom_field'] = '%s required!';
+
 
 
 ### Models
@@ -151,13 +180,10 @@ The engine is under the system folder and stores all the critical components of 
 
 Depending on the type of file being 
 
-### Controllers
 
 
 
-ControllerDirectoryFilename
- 
-So for example a blog extension structure maybe
+
 
 ### Models
 
@@ -165,30 +191,7 @@ So for example a blog extension structure maybe
 
 ### Language
 
-Language files are basically just arrays and are broken into a few different parts.
 
-###### Example:
-
-``<?php
-// Heading``
-$_['heading_title']      = 'My Heading';
-
-// Text
-``$_['text_account']       = 'General ';
-
-// Entry``
-$_['entry_firstname']    = 'First Name';
-$_['entry_lastname']     = 'Last Name';
-$_['entry_email']        = 'E-Mail';
-$_['entry_telephone']    = 'Telephone';
-
-// Error
-$_['error_exists']       = 'Warning: E-Mail address is already registered!';
-$_['error_firstname']    = 'First Name must be between 1 and 32 characters!';
-$_['error_lastname']     = 'Last Name must be between 1 and 32 characters!';
-$_['error_email']        = 'E-Mail Address does not appear to be valid!';
-$_['error_telephone']    = 'Telephone must be between 3 and 32 characters!';
-$_['error_custom_field'] = '%s required!';
 
  
 ### View
