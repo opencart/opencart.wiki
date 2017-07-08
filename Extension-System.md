@@ -4,18 +4,18 @@ Extension System
 
 Types of extension
  
- analytics
-captcha
-dashboard
-extension
-feed
-fraud
-module
-payment
-report
-shipping
-theme
-total
+* analytics
+* captcha
+* dashboard
+* extension
+* feed
+* fraud
+* module
+* payment
+* report
+* shipping
+* theme
+* total
 
  
 Allowed paths for extension files
