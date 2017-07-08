@@ -55,6 +55,10 @@ System folder
 * library/
 * storage/
 
+### engine
+
+The engine is under the system folder and stores all the critical components of the OpenCart framework that allow OpenCart to run. 
+
 <a name="Loading" />
 
 ## Loading
@@ -134,7 +138,6 @@ OpenCart tries to detect the language your browser is using even if the database
 
 The language directory should be named after [Web browser language identification codes](http://www.metamodpro.com/browser-language-codes) in lowercase. 
 
-
 Language|Code|Language|Code|Language|Code
 ---------|--|--------|------------|------------|------------
 Afrikaans|af|Croatian|hr|Greek|el
@@ -146,7 +149,8 @@ Language files are basically just arrays and are broken into a few different par
 
 ###### Example:
 
-```<?php
+```
+<?php
 // Heading
 $_['heading_title']      = 'My Heading';
 
@@ -168,17 +172,19 @@ $_['error_telephone']    = 'Telephone must be between 3 and 32 characters!';
 $_['error_custom_field'] = '%s required!';
 ```
 
-
 ### Models
 
 Description
 
 #### Code Structure
 
-
-
 ### Views
 
+Description
+
+#### File Structure
+
+Admin
 
 * view/
 * view/image/
@@ -186,20 +192,20 @@ Description
 * view/sass/
 * view/template/
 
+Catalog
 
+* catalog/controller/
+* catalog/language/
+* catalog/model/
+* catalog/view/theme/template
 
-
-**Catalog**
-
-**System**
-
-
+#### Code Structure
 
 ### config
 
-### engine
+(Description)
 
-The engine is under the system folder and stores all the critical components of the OpenCart framework that allow OpenCart to run. 
+#### Code Structure
 
 ### helper
 
@@ -226,12 +232,6 @@ Depending on the type of file being
  
 ### View
 
-
-
-* catalog/controller/
-* catalog/language/
-* catalog/model/
-* catalog/view/theme/template
 
 
 ### Config
