@@ -30,6 +30,8 @@ In web based MVC the view is normally where the templates are stored.
 
 The bit in the middle where logic is used to choose which models to load and push the data into the view / template.
 
+![alt text](http://docs.opencart.com/image/mvcl.png "OpenCart MVC")
+
 <a name="File-Structure" />
 
 ## File Structure
