@@ -57,6 +57,16 @@ In the two application directories you will find the controller, model, view and
 * library/
 * storage/
 
+### storage
+
+(Description)
+
+* config/
+* engine/
+* helper/
+* library/
+* storage/
+
 <a name="Loading" />
 
 ## Loading
@@ -215,17 +225,3 @@ Catalog
 (Description)
 
 #### Code Structure
-
-### storage
-
-(Description)
-
-* config/
-* engine/
-* helper/
-* library/
-* storage/
-
-
-
-
