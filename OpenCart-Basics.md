@@ -42,16 +42,16 @@ The front and the admin are spit into two separate folders and the shared librar
 * catalog - Store Front
 * system - Shared System Files
 
-In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
+### Application
 
-### Application Folders
+In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
 
 * controller/
 * language/
 * model/
 * view/
 
-### System Folders
+### System
 
 * config/
 * engine/
@@ -59,15 +59,22 @@ In the two application directories you will find the controller, model, view and
 * library/
 * storage/
 
-### storage
+### Storage
 
-(Description)
+The storage directories are used for storing 
 
-* config/
-* engine/
-* helper/
-* library/
-* storage/
+* cache/
+* download/
+* logs/
+* modification/
+* session/
+* upload/
+* vendor/
+
+NOTE!
+
+It's very important that you move the storage directory outside of the web directory as the files stored here can contain compromise the security of a users web site.
+
 
 <a name="Loading" />
 
