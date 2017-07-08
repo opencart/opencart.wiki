@@ -2,7 +2,7 @@
 * [File Structure](#File-Structure)
 * [Loading](#Loading)
 * [Components](#Components)
-  * [Controller](#Controllers)
+  * [Controller](#Controller)
   * [Language](#Language)
   * [Model](#Model)
   * [View](#View)
@@ -136,9 +136,13 @@ Models can be access directory in the code using:
 
 Please refer to the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) for the class API.
 
+<a name="Components" />
+
 ## Components
 
 Components Description 
+
+<a name="Controller" />
 
 ### Controllers
 
