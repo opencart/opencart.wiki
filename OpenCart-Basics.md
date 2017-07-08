@@ -42,10 +42,10 @@ The front and the admin are spit into two separate folders and the shared librar
 
 In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
 
-* /controller/
-* /language/
-* /model/
-* /view/
+* controller/
+* language/
+* model/
+* view/
 
 System folder 
 
