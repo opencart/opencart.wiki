@@ -87,7 +87,6 @@ the last part of the route will either be the file name or the
 
 So 
 
-
 ### Code Loading
 
 The [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) is used to load the different components of OpenCart. Only the library classes can be auto loaded upon [Object Initialization](http://php.net/manual/en/language.types.object.php).
@@ -205,34 +204,26 @@ Catalog
 
 ### helper
 
+(Description)
+
+#### Code Structure
+
 ### library
+
+(Description)
+
+#### Code Structure
 
 ### storage
 
-Depending on the type of file being 
+(Description)
+
+* config/
+* engine/
+* helper/
+* library/
+* storage/
 
 
-
-### Models
-
-(Add Content)
-
-### Language
-
-
-
- 
-### View
-
-
-
-### Config
-(Add Content) 
- 
-### Library
-(Add Content) 
-
-### Helpers
-(Add Content) 
 
 
