@@ -2,8 +2,8 @@ OpenCart structure is split into 2 separate applications. One is the catalog (st
 
 * [MVC Structure](#MVC-Structure)
 * [File Structure](#File-Structure)
+* [Loading](#Loading)
 * [Components](#Components)
-  * [Loading](#Loading)
   * [Controllers](#Components)
   * [Language](#Components)
   * [Model](#Components)
