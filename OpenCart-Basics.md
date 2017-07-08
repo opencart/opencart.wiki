@@ -1,8 +1,8 @@
 OpenCart structure is split into 2 separate applications. One is the catalog (store front) and admin (administration). Each application structure is based on the Model View Controller [(MVC) paradigm](https://en.wikipedia.org/wiki/Model-view-controller) and includes a shared library.
 
-* [MVC Structure](#mvc-structure)
-* [File Structure](#file-structure)
-* [Code Structure](#code-structure)
+* [MVC Structure](#MVC-Structure)
+* [File Structure](#File -Structure)
+* [Components](#Components)
 * [Loading](#Loading)
 
 <a name="mvc-Structure" />
@@ -34,26 +34,6 @@ The front and the admin are spit into two separate folders and the shared librar
 * system - Shared System Files
 
 In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
-
-### Controllers
-
-### Languages
-
-OpenCart tries to detect the language your browser is using even if the database is down it will use the directory name to see
-
-The language directory should be named after [Web browser language identification codes](http://www.metamodpro.com/browser-language-codes) in lowercase. 
-
-
-Language|Code|Language|Code|Language|Code
----------|--|--------|------------|------------|------------
-Afrikaans|af|Croatian|hr|Greek|el
-Albanian|sq			
-
-
-### Models
-
-
-### Views
 
 ### catalog
 
@@ -107,6 +87,46 @@ Under the system folder
 * storage/
 
 
+## Components
+
+Description 
+
+### Controllers
+
+Description 
+
+#### Code Structure
+
+
+
+### Languages
+
+OpenCart tries to detect the language your browser is using even if the database is down it will use the directory name to see
+
+The language directory should be named after [Web browser language identification codes](http://www.metamodpro.com/browser-language-codes) in lowercase. 
+
+
+Language|Code|Language|Code|Language|Code
+---------|--|--------|------------|------------|------------
+Afrikaans|af|Croatian|hr|Greek|el
+Albanian|sq			
+
+#### Code Structure
+
+
+### Models
+
+Description
+
+#### Code Structure
+
+
+
+### Views
+
+
+
+
 
 
 
@@ -128,9 +148,7 @@ The engine is under the system folder and stores all the critical components of 
 
 ### storage
 
-<a name="Code-Structure" />
 
-## Code Structure
 Depending on the type of file being 
 
 ### Controllers
