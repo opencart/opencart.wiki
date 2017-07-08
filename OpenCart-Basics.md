@@ -9,7 +9,6 @@ OpenCart structure is split into 2 separate applications. One is the catalog (st
   * [Model](#Components)
   * [View](#Components)
   * [Config](#Components)
- 
   * [Helper](#Helper)
 
 <a name="mvc-Structure" />
