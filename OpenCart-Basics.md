@@ -55,10 +55,6 @@ System folder
 * library/
 * storage/
 
-### engine
-
-The engine is under the system folder and stores all the critical components of the OpenCart framework that allow OpenCart to run. 
-
 <a name="Loading" />
 
 ## Loading
@@ -213,11 +209,7 @@ Catalog
 
 ### storage
 
-
 Depending on the type of file being 
-
-
-
 
 
 
