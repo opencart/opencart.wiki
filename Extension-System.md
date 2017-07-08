@@ -17,8 +17,7 @@ Types of extension
 * theme
 * total
 
- 
-Allowed paths for extension files
+Allowed directories extension files can be written to.
  
 Admin
 
