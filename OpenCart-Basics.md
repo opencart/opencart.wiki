@@ -59,11 +59,10 @@ Controller Description
 
 #### Code Structure
 
-ControllerDirectoryFilename
- 
 So for example a blog extension structure maybe
 
-
+`ControllerDirectoryFilename`
+ 
 ### Languages
 
 OpenCart tries to detect the language your browser is using even if the database is down it will use the directory name to see
@@ -82,12 +81,12 @@ Language files are basically just arrays and are broken into a few different par
 
 ###### Example:
 
-``<?php
-// Heading``
+```<?php
+// Heading
 $_['heading_title']      = 'My Heading';
 
 // Text
-``$_['text_account']       = 'General ';
+$_['text_account']       = 'General';
 
 // Entry``
 $_['entry_firstname']    = 'First Name';
@@ -102,7 +101,7 @@ $_['error_lastname']     = 'Last Name must be between 1 and 32 characters!';
 $_['error_email']        = 'E-Mail Address does not appear to be valid!';
 $_['error_telephone']    = 'Telephone must be between 3 and 32 characters!';
 $_['error_custom_field'] = '%s required!';
-
+```
 
 
 ### Models
