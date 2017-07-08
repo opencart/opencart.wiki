@@ -2,7 +2,7 @@
 * [File Structure](#File-Structure)
 * [Loading](#Loading)
 * [Components](#Components)
-  * [Controllers](#Controllers)
+  * [Controller](#Controllers)
   * [Language](#Language)
   * [Model](#Model)
   * [View](#View)
@@ -10,7 +10,7 @@
   * [Config](#Config)
   * [Helper](#Helper)
 
-<a name="mvc-Structure" />
+<a name="MVC-Structure" />
 
 ## MVC Structure
 
@@ -42,12 +42,14 @@ The front and the admin are spit into two separate folders and the shared librar
 
 In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
 
+### Application Folders
+
 * controller/
 * language/
 * model/
 * view/
 
-System folder 
+### System Folders
 
 * config/
 * engine/
