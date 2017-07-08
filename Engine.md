@@ -12,7 +12,13 @@ A basic container class with only set and get methods to store library objects.
 
 ### Methods
 
-* `get(string $key) `
+* `get(string $key)`
+Gets the cache data by key
+
+##### Returns
+
+(object) - returns the stored library objects
+
 * `set(string $key, object $value)` - Caches data using a key
 * `has(string $key)` - Deletes the cache by key
 
@@ -68,3 +74,5 @@ The loader class is for loading the different components of the OpenCart framewo
 ## Action
 
 Action classes are used to load controllers.
+
+`return new Action('common/home');`
