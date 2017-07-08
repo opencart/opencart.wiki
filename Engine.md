@@ -1,5 +1,3 @@
-
-
 * [Registry](#registry)
 * [Loader](#loader)
 * [Action](#action)
@@ -14,13 +12,19 @@ A basic container class with only set and get methods to store library objects.
 
 ### Methods
 
-#### `get(string $key) (object)`
+`get(string $key) `
 
 Gets the cache data by key
 
 ##### Parameters
 
+$key
+
 ##### Returns
+
+(object) - returns the stored library objects
+
+
 
 * `set(string $key, object $value)` - Caches data using a key
 * `has(string $key)` - Deletes the cache by key
