@@ -4,11 +4,12 @@ OpenCart structure is split into 2 separate applications. One is the catalog (st
 * [File Structure](#File-Structure)
 * [Loading](#Loading)
 * [Components](#Components)
-  * [Controllers](#Components)
-  * [Language](#Components)
-  * [Model](#Components)
-  * [View](#Components)
-  * [Config](#Components)
+  * [Controllers](#Controllers)
+  * [Language](#Language)
+  * [Model](#Model)
+  * [View](#View)
+  * [Library](#Library)
+  * [Config](#Config)
   * [Helper](#Helper)
 
 <a name="mvc-Structure" />
