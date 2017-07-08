@@ -35,50 +35,12 @@ The front and the admin are spit into two separate folders and the shared librar
 
 In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
 
-### catalog
+* /controller/
+* /language/
+* /model/
+* /view/
 
-* catalog/controller/
-* catalog/language/
-* catalog/model/
-
-
-
-* admin/controller/**
-* admin/language/
-* admin/model/
-* admin/view/
-
-* catalog/
-* **catalog/controller/**
-* catalog/language/
-* catalog/model/
-* catalog/view/
-
-
-for the admin 
-
-
-
-
-* language/
-* model/
-* view/
-* view/image/
-* view/stylesheets/
-* view/sass/
-* view/template/
-
-### Store Font
-
-* catalog/
-* catalog/controller/
-* catalog/language/
-* catalog/model/
-* catalog/view/
-
-
-
-Under the system folder 
+System folder 
 
 * config/
 * engine/
@@ -154,7 +116,11 @@ Description
 ### Views
 
 
-
+* view/
+* view/image/
+* view/stylesheets/
+* view/sass/
+* view/template/
 
 
 
