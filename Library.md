@@ -1,4 +1,4 @@
-Library classes are loaded with the [engine loader](https://github.com/opencart/opencart/wiki/Engine#loader).
+Library classes are loaded with the [loader](https://github.com/opencart/opencart/wiki/Engine#loader).
 
 * [Cache](#cache)
 * [Config](#config)
