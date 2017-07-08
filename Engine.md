@@ -8,7 +8,10 @@
 
 A basic container class with only set and get methods to store library objects.
 
-* `get(string $key) (object)` - Gets the cache data by key
+### `get(string $key) (object)`
+
+Gets the cache data by key
+
 * `set(string $key, object $value)` - Caches data using a key
 * `has(string $key)` - Deletes the cache by key
 
