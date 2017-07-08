@@ -42,6 +42,9 @@ The front and the admin are spit into two separate folders and the shared librar
 * catalog - Store Front
 * system - Shared System Files
 
+![alt text](http://docs.opencart.com/image/mvcl.png "OpenCart MVC")
+
+
 ### Application
 
 In the two application directories you will find the controller, model, view and a language folder. This so each of component that makes up the OpenCart application can be easily managed.
