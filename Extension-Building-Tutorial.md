@@ -1,8 +1,16 @@
-Example
- 
-Creating a blog CMS within opencart
- 
-DB
+Creating a blog CMS within OpenCart.
+
+## 1. DB
+
+Whenever I start building a new application i always start with the DB structure then work around that to create the controllers, models and views. 
+
+###### Blog Table
+
+`
+
+
+`
+
  
 Admin
  
