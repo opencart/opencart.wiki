@@ -152,7 +152,14 @@ Controller Description
 
 So for example a blog extension structure maybe
 
-`ControllerDirectoryFilename`
+```
+<?php
+class ControllerCmsBlog extends Controller {
+  public function index() {
+  
+  }
+}
+```
  
 ### Languages
 
