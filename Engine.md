@@ -69,14 +69,18 @@ Action classes are used to load controllers.
 ###### Example
 
 ```
-return new Action('common/home');
+$action = new Action('common/home');
+$action->execute($this->registry);
 ```
+
 #### __construct
 
 `__construct(string $registry)`
 
 #### execute
 
-`execute(object $registry)`
-
 Gets the cache data by key
+
+`execute(object $registry) : mixed`
+
+
