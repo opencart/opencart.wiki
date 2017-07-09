@@ -155,6 +155,7 @@ So for example a blog extension structure maybe
 ```
 <?php
 class ControllerCmsBlog extends Controller {
+  // If no method is called index is called by default
   public function index() {
   
   }
