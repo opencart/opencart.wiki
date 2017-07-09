@@ -52,9 +52,9 @@ is the same as
 ## Loader
 
 * `__construct(string $registry)` - Gets the cache data by key
-* `controller(string $key, object $value)` - Caches data using a key
-* `model(string $key)` - Deletes the cache by key
-* `view(string $key)` - Deletes the cache by key
+* `controller(string $key, object $value)` - loads the requested controller into the registry class.
+* `model(string $key)` - loads the requested controller into the registry class.
+* `view(string $key, array $value)` - loads the requested view and returns the output.
 * `library(string $key)` - Deletes the cache by key
 * `helper(string $key)` - Deletes the cache by key
 * `config(string $key)` - Deletes the cache by key
