@@ -9,4 +9,4 @@ Overview
 * [Events System](https://github.com/opencart/opencart/wiki/Events-System)
 * [Modification System](https://github.com/opencart/opencart/wiki/Modification-System)
 * [Extension System](https://github.com/opencart/opencart/wiki/Extension-System)
-* [Extension Building Tutorial](https://github.com/opencart/opencart/wiki/Extension-Building-Tutorial)
+* [Extension Building Tutorial Part 1](https://github.com/opencart/opencart/wiki/Extension-Building-Tutorial-Part-1)
