@@ -268,6 +268,6 @@ Catalog
 
 ### Library
 
-(Description)
+A complete list of available library is here.
 
 #### Code Structure
