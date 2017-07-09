@@ -13,7 +13,7 @@ A basic container class with only set and get methods to store library objects.
 returns the library object by key
 
 ```
-get(string $key)
+get(string $key) : object
 ``` 
 
 #### set
@@ -21,7 +21,7 @@ get(string $key)
 Sets a new library 
 
 ```
-set(string $key, object $value)
+set(string $key, object $value) : null
 ```
 
 #### has
