@@ -1,4 +1,4 @@
-Creating a blog CMS within OpenCart.
+Creating a Blog CMS within OpenCart.
 
 * [DB](#db)
 * [Administration](#db)
