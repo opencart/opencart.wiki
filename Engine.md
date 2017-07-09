@@ -21,7 +21,7 @@ get(string $key) : object
 Sets a new library 
 
 ```
-set(string $key, object $value) : null
+set(string $key, object $value) : void
 ```
 
 #### has
@@ -29,14 +29,8 @@ set(string $key, object $value) : null
 Deletes the cache by key
 
 ```
-has(string $key)
+has(string $key) : void
 ```` 
-
-##### Returns
-
-(object) - returns the stored library objects
-
-
 
 
 
