@@ -7,8 +7,12 @@ Whenever I start building a new application i always start with the DB structure
 ###### Blog Table
 
 ```
-
-
+CREATE TABLE `oc_blog` (
+  `blog_id` int(11) NOT NULL,
+  `image` varchar(255) DEFAULT NULL,
+  `sort_order` int(3) NOT NULL DEFAULT '0',
+  `status` tinyint(1) NOT NULL DEFAULT '1'
+) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 ```
 
 ###### Blog Description Table
