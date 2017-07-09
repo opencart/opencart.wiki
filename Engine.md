@@ -26,7 +26,7 @@ set(string $key, object $value) : void
 
 #### has
 
-Deletes the cache by key
+Checks if a library is using a key
 
 ```
 has(string $key) : void
