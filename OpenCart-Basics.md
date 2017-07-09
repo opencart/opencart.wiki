@@ -204,6 +204,8 @@ $_['error_telephone']    = 'Telephone must be between 3 and 32 characters!';
 $_['error_custom_field'] = '%s required!';
 ```
 
+<a name="Model" />
+
 ### Models
 
 Description
@@ -221,6 +223,7 @@ class ControllerCmsBlog extends Controller {
 ```
 
 
+<a name="View" />
 
 ### Views
 
