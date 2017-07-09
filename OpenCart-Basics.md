@@ -78,7 +78,6 @@ NOTE!
 
 It's very important that you move the storage directory outside of the web directory as the files stored here can contain compromise the security of a users web site.
 
-
 <a name="Loading" />
 
 ## Loading
@@ -158,10 +157,10 @@ So for example a blog extension structure maybe
 ```
 <?php
 class ControllerCmsBlog extends Controller {
-  // If no method is called index is called by default
-  public function index() {
+   // If no method is called index is called by default
+   public function index() {
   
-  }
+   }
 }
 ```
  
