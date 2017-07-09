@@ -65,8 +65,6 @@ In the two application directories you will find the controller, model, view and
 
 It's very important that you move the storage directory outside of the web directory as the files stored here can contain compromise the security of a users web site.
 
-The storage directories are used for storing 
-
 * cache/
 * download/
 * logs/
