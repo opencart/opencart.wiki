@@ -94,10 +94,13 @@ The route URL variable in the address bar will need to match up with the path of
 ###### Example
 
 URL
+
 ```
 https://www.yourstore.com/index.php?route=account/login
 ```
+
 Path to file
+
 ```
 /catalog/controller/account/login.php
 ```
@@ -114,11 +117,11 @@ So
 
 The [loader class](https://github.com/opencart/opencart/wiki/Engine#loader) is used to load the different components of OpenCart. Only the library classes can be auto loaded upon [Object Initialization](http://php.net/manual/en/language.types.object.php).
 
-###### Example Controller load:
+###### Example Controller load
 
 `$this->load->controller('directory/filename');`
 
-###### Example Model load:
+###### Example Model load
 
 `$this->load->model('directory/filename');`
 
@@ -177,7 +180,7 @@ Albanian|sq
 
 Language files are basically just arrays and are broken into a few different parts.
 
-###### Example:
+###### Example
 
 ```
 <?php
