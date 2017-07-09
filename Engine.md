@@ -27,8 +27,13 @@ is the same as
 returns the library object by key
 
 ```
-* @param mixed[] $items Array structure to count the elements of.
-* @return int Returns the number of elements.
+ /**
+  * Counts the number of items in the provided array.
+  *
+  * @param mixed[] $items Array structure to count the elements of.
+  *
+  * @return int Returns the number of elements.
+  */
 
 get(string $key) : object
 ``` 
