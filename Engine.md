@@ -29,7 +29,7 @@ set(string $key, object $value) : void
 Checks if a library is using a key
 
 ```
-has(string $key) : void
+has(string $key) : boolean
 ```` 
 
 
