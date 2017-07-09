@@ -8,10 +8,11 @@ Whenever I start building a new application i always start with the DB structure
 
 ```
 CREATE TABLE `oc_blog` (
-  `blog_id` int(11) NOT NULL,
+  `blog_id` int(11) NOT NULL AUTO_INCREMENT,
   `image` varchar(255) DEFAULT NULL,
-  `sort_order` int(3) NOT NULL DEFAULT '0',
-  `status` tinyint(1) NOT NULL DEFAULT '1'
+  `sort_order` int(3) NOT NULL,
+  `status` tinyint(1) NOT NULL,
+  PRIMARY KEY (`blog_id`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 ```
 
@@ -19,12 +20,13 @@ CREATE TABLE `oc_blog` (
 
 ```
 CREATE TABLE `oc_blog_description` (
-  `blog_id` int(11) NOT NULL,
+  `blog_id` int(11) NOT NULL AUTO_INCREMENT,
   `language_id` int(11) NOT NULL,
   `title` varchar(64) NOT NULL,
-
-
-
+  `description` mediumtext NOT NULL,
+  `meta_title` varchar(255) NOT NULL,
+  `meta_description` varchar(255) NOT NULL,
+  `meta_keyword` varchar(255) NOT NULL,
   PRIMARY KEY (`blog_id`,`language_id`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_general_ci;
 ```
