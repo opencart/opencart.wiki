@@ -66,4 +66,17 @@ The loader class is for loading the different components of the OpenCart framewo
 
 Action classes are used to load controllers.
 
-`return new Action('common/home');`
+###### Example
+
+```
+return new Action('common/home');
+```
+#### __construct
+
+`__construct(string $registry)`
+
+#### execute
+
+`execute(object $registry)`
+
+Gets the cache data by key
