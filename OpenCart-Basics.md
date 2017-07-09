@@ -231,19 +231,25 @@ Catalog
 
 #### Code Structure
 
-### config
+<a name="Config" />
+
+### Config
 
 (Description)
 
 #### Code Structure
 
-### helper
+<a name="Helper" />
+
+### Helper
 
 (Description)
 
 #### Code Structure
 
-### library
+<a name="Library" />
+
+### Library
 
 (Description)
 
