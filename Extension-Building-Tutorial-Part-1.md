@@ -1,9 +1,14 @@
 Creating a blog CMS within OpenCart.
 
-* DB
-* Administration
-* Creating the Controller
-* Creating the Model
+* [DB](#db)
+* [Administration](#db)
+  * [Creating the Controller](#db)
+  * [Creating the Model](#db)
+  * [Creating the View](#db)
+* [Store Front](#db)
+  * [Creating the Controller](#db)
+  * [Creating the Model](#db)
+  * [Creating the View](#db)
 
 ## 1. DB
 
