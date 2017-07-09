@@ -77,12 +77,16 @@ $action->execute($this->registry);
 
 Constructor.
 
-`__construct(string $registry)`
+```
+__construct(string $registry)
+```
 
 #### execute
 
 Gets the cache data by key
 
-`execute(object $registry) : mixed`
+```
+execute(object $registry) : mixed
+```
 
 
