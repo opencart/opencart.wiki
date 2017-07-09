@@ -83,7 +83,7 @@ __construct(string $registry)
 
 #### execute
 
-Gets the cache data by key
+Calls the requested controller. Requires the registry so it can be passed into the controller. 
 
 ```
 execute(object $registry) : mixed
