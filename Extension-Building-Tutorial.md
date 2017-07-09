@@ -2,7 +2,7 @@ Creating a blog CMS within OpenCart.
 
 ## 1. DB
 
-Whenever I start building a new application i always start with the DB structure then work around that to create the controllers, models and views. 
+Whenever I start building a new application i normally start with the DB structure then work around that to create the controllers, models and views. 
 
 ###### Blog Table
 
@@ -12,6 +12,7 @@ CREATE TABLE `oc_blog` (
   `image` varchar(255) DEFAULT NULL,
   `sort_order` int(3) NOT NULL,
   `status` tinyint(1) NOT NULL,
+  `date_added` datetime,
   PRIMARY KEY (`blog_id`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 ```
