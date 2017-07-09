@@ -6,22 +6,18 @@
 
 A basic container class with only set and get methods to store library objects.
 
-### Properties
-
-* `$data` - Storage
-
 ### Methods
 
-* `get(string $key)` returns the cache data by key
+#### get
+
+`get(string $key)` returns the cache data by key
+
+#### set
 * `set(string $key, object $value)` - Caches data using a key
+
+#### has
+
 * `has(string $key)` - Deletes the cache by key
-
-Gets the cache data by key
-
-##### Parameters
-
-* `string $key` - Required
-
 
 ##### Returns
 
