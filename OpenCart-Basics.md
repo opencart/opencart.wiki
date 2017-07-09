@@ -208,6 +208,18 @@ Description
 
 #### Code Structure
 
+```
+<?php
+class ControllerCmsBlog extends Controller {
+  // If no method is called index is called by default
+  public function index() {
+  
+  }
+}
+```
+
+
+
 ### Views
 
 Description
