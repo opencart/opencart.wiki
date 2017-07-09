@@ -75,6 +75,8 @@ $action->execute($this->registry);
 
 #### __construct
 
+Constructor.
+
 `__construct(string $registry)`
 
 #### execute
