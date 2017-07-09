@@ -40,15 +40,6 @@ CREATE TABLE `oc_blog_description` (
 Admin Controller
  
 Admin Model
- 
-Admin View
- 
-Catalog
- 
-Creating the Controller
- 
-Creating the Model
-
 ```
 <?php
 class ModelCatalogBlog extends Model {
@@ -192,6 +183,17 @@ class ModelCatalogBlog extends Model {
 	}
 }
 ```
+
+ 
+Admin View
+ 
+Catalog
+ 
+Creating the Controller
+ 
+Creating the Model
+
+
  
 Creating the View
  
