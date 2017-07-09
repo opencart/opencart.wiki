@@ -24,11 +24,12 @@ is the same as
 
 #### get
 
-returns the library object by key
-
 ```
 get(string $key) : object
 ``` 
+
+returns the library object by key
+
 
 * `param mixed[] $items Array structure to count the elements of.`
 * `return int Returns the number of elements.`
