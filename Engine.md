@@ -23,7 +23,7 @@ $this->cache->get('products');
 
 #### `object get(string $key)`
 
-description
+Returns the library object.
 
 ##### Parameters
 
