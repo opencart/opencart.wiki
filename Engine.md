@@ -11,10 +11,12 @@ There is no need to use the registry class directly with controllers as is avail
 ###### Example
 
 ```
-// is the same as
+$this->load->library('cache');
 
+// is the same as
 $this->registry->get('cache')->get('products');
 
+// is the same as
 $this->cache->get('products');
 ```
 
