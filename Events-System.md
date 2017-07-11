@@ -57,7 +57,7 @@ Needs to be set to catalog or admin.
 * config
 
 ##### Folder
-Folder is optional depending if the path of the file being loaded is within a subfolder or not.
+Folder is optional depending if the path of the file being loaded is within a sub-folder or not.
 
 ##### File
 File name being called.
@@ -85,6 +85,7 @@ If no method is set then it will call index.
 When your module is uninstalled you will need to ensure that you remove all of the events that you registered.
 
 **Remove your Event**
+
 ```
 $this->model_setting_event->deleteEvent('my_theme');
 ```
@@ -104,15 +105,14 @@ Examples:
 
 ### Controller
 
-#### Parameters (2)
+###### Parameters
 
-##### $route
-The route that is being called.
+| Tables | Type   | Description |
+|:------ |:-------|:------------|
+| $route | string | gets the library object by key |
+| $data| array | The data being being fed into the controller |
 
-##### $data
-The data being being fed into the controller.
-
-#### Return
+###### Return
 If you return the data it will stop any other event actions that are set to be called.  
 
 ### Model
