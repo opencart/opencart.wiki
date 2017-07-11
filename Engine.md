@@ -13,8 +13,6 @@ There is no need to use the registry class directly with controllers as is avail
 ```
 // is the same as
 
-$this->cache->get('products');
-
 $this->registry->get('cache')->get('products');
 
 $this->cache->get('products');
