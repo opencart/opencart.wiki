@@ -55,6 +55,8 @@ Checks if a library is using a key
 |:------------- |:-----|:------------|
 | $key | string | gets the library object by key |
 
+returns if a library key is being used.
+
 ***
 
 ## Loader
