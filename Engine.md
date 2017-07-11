@@ -44,8 +44,8 @@ Sets a new library
 
 ##### Parameters
 
-| Tables        | Type | Description |
-| ------------- |:----:| -----:|
+| Tables | Type | Description |
+| :--- | :--- | :--- |
 | $key | string | gets the library object by key |
 | $value | object | gets the library object by key |
 
