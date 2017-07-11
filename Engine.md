@@ -36,7 +36,7 @@ description
 
 returns the library object by key
 
-#### void set(string $key, object $value)
+```#### void set(string $key, object $value)```
 
 Sets a new library
 
