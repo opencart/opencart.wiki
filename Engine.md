@@ -10,7 +10,7 @@ There is no need to use the registry class directly with controllers as is avail
 
 ###### Example
 
-````
+```
 $this->registry->get('cache')->get('products');
 
 // is the same as 
