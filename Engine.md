@@ -28,14 +28,15 @@ description
 
 ##### Parameters
 
+| Tables        | Type | Description |
+| ------------- |:----:| -----:|
+| $key | string | gets the library object by key |
 
 ##### Returns
 
 returns the library object by key
 
 
-* `param mixed[] $items Array structure to count the elements of.`
-* `return int Returns the number of elements.`
 
 #### set
 
