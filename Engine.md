@@ -26,33 +26,40 @@ is the same as
 
 description
 
-##### Parameters
+###### Parameters
 
 | Tables        | Type | Description |
 | ------------- |:----:| -----:|
 | $key | string | gets the library object by key |
 
-##### Returns
+###### Returns
 
 returns the library object by key
 
 
-
-#### set
+#### void set(string $key, object $value)
 
 Sets a new library 
 
-```
-set(string $key, object $value) : void
-```
+###### Parameters
 
-#### has
+| Tables        | Type | Description |
+| ------------- |:----:| -----:|
+| $key | string | gets the library object by key |
+| $value | object | gets the library object by key |
+
+
+#### boolean has(string $key) 
 
 Checks if a library is using a key
 
-```
-has(string $key) : boolean
-```` 
+###### Parameters
+
+| Tables        | Type | Description |
+| ------------- |:----:| -----:|
+| $key | string | gets the library object by key |
+
+
 
 ## Loader
 
