@@ -26,22 +26,21 @@ is the same as
 
 description
 
-###### Parameters
+##### Parameters
 
-| Tables        | Type | Description |
-| ------------- |:----:| -----:|
-| $key | string | gets the library object by key |
+| Tables | Type   | Description |
+|:------ |:-------|:------------|
+| $key   | string | gets the library object by key |
 
-###### Returns
+##### Returns
 
 returns the library object by key
 
-
 #### void set(string $key, object $value)
 
-Sets a new library 
+Sets a new library
 
-###### Parameters
+##### Parameters
 
 | Tables        | Type | Description |
 | ------------- |:----:| -----:|
