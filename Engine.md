@@ -63,8 +63,23 @@ Returns if a library key is being used.
 
 ## Loader
 
-* `__construct(string $registry)` - Gets the cache data by key
+* `__construct(string $registry)`
+
+##### Parameters
+
+| Tables        | Type | Description |
+|:------------- |:-----|:------------|
+| $registry | object | object registry |
+
 * `controller(string $key, object $value)` - loads the requested controller into the registry class.
+
+##### Parameters
+
+| Tables        | Type | Description |
+|:------------- |:-----|:------------|
+| $registry | object | object registry |
+
+
 * `model(string $key)` - loads the requested controller into the registry class.
 * `view(string $key, array $value)` - loads the requested view and returns the output.
 * `library(string $key)` - Deletes the cache by key
