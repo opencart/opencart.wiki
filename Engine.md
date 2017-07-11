@@ -36,7 +36,7 @@ description
 
 returns the library object by key
 
-```#### void set(string $key, object $value)```
+`#### void set(string $key, object $value)`
 
 Sets a new library
 
@@ -48,7 +48,7 @@ Sets a new library
 | $value | object | gets the library object by key |
 
 
-#### boolean has(string $key) 
+`#### boolean has(string $key)`
 
 Checks if a library is using a key
 
