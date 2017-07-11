@@ -55,8 +55,12 @@ Checks if a library is using a key
 ###### Parameters
 
 | Tables        | Type | Description |
-| ------------- |:----:| -----:|
+|:------------- |:-----|: -----------|
 | $key | string | gets the library object by key |
+
+
+
+
 
 
 
