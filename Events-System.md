@@ -27,6 +27,7 @@ $this->model_setting_event->addEvent(code, trigger, action);
 ```
 $this->model_setting_event->addEvent('my_theme', 'catalog/controller/catalog/product/before', 'my_theme/product');
 ```
+
 #### Code
 Code should be a unique code that is unique only to your extensions. you could use your OpenCart username then the name of the extension.
 
