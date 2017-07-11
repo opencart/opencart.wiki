@@ -22,11 +22,14 @@ is the same as
 
 ### Methods
 
-#### get
+#### `object get(string $key)`
 
-```
-get(string $key) : object
-``` 
+description
+
+##### Parameters
+
+
+##### Returns
 
 returns the library object by key
 
