@@ -120,3 +120,5 @@ execute(object $registry) : mixed
 ```
 
 
+## Event
+
