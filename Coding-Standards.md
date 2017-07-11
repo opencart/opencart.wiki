@@ -13,7 +13,7 @@
 * [HTML / CSS rules](#html-css)
 * [PHP CodeSniffer](#codesniffer)
 
-<a name="file-types"/>
+<a name="file-types" />
 
 ## File types & encoding
 
@@ -37,7 +37,7 @@ All PHP files must include a closing tag for versions before 2.0. PHP files in a
 ?>
 ```
 
-<a name="indentation"/>
+<a name="indentation" />
 
 ## Indentation
 
@@ -45,19 +45,19 @@ PHP files must be indented using the TAB character. 4 space tabs are not support
 
 HTML in template files (.tpl) must be indented using 2 spaces, not 4 spaces or TABS. JavaScript must be indented using the TAB character.
 
-<a name="spacing"/>
+<a name="spacing" />
 
 ## Spacing
 
 IF, WHILE, FOR etc should have a space before and after the brackets.
 
-###### Correct:
+###### Correct
 
 ```
 if () {
 ```
 
-###### Incorrect:
+###### Incorrect
 
 ```
 if(){
@@ -65,13 +65,13 @@ if(){
 
 ELSE etc should have a space after and before the curly braces
 
-###### Correct:
+###### Correct
 
 ```
 } else {
 ```
 
-###### Incorrect:
+###### Incorrect
 
 ```
 }else{
@@ -79,13 +79,13 @@ ELSE etc should have a space after and before the curly braces
 
 Type casting does NOT have a space before the variable
 
-###### Correct:
+###### Correct
 
 ```
 (int)$var
 ```
 
-###### Incorrect:
+###### Incorrect
 
 ```
 (int) $var
@@ -93,18 +93,18 @@ Type casting does NOT have a space before the variable
 
 Setting a variable should always have a space before and after the equals sign
 
-###### Correct:
+###### Correct
 
 ```
 $var = 1;
 ```
-###### Incorrect:
+###### Incorrect
 
 ```
 $var=1;
 ```
 
-<a name="whitespace"/>
+<a name="whitespace" />
 
 ## Whitespace
 
@@ -112,7 +112,7 @@ After any code, but before a new line - there should be no white space. The same
 
 After the closing PHP tag it is extremely important to remove any white space.
 
-<a name="new-lines"/>
+<a name="new-lines" />
 
 ## New Lines
 
@@ -120,7 +120,7 @@ Opening curly braces do not go onto a new line, they will always have a space be
 
 1 True Brace Style (1TBS) ([WIKI](http://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS))
 
-###### Correct:
+###### Correct
 
 ```
 if ($my_example == 1) {
@@ -132,7 +132,7 @@ public function addExample() {
 } else {
 ```
 
-###### Incorrect:
+###### Incorrect
 
 ```
 if ($my_example == 1)
@@ -161,7 +161,7 @@ All files should be in lower case and words separated by an underscore.
 
 Class names and method names should be camel case.
 
-###### Correct:
+###### Correct
 
 ```
 class ModelExampleExample extends Model
@@ -169,7 +169,7 @@ class ModelExampleExample extends Model
 public function addExample()
 ```
 
-###### Incorrect:
+###### Incorrect
 
 ```
 class model_exampleexample extends Model
@@ -179,13 +179,13 @@ public function add_example()
 
 A method scope should always be cast.
 
-###### Correct:
+###### Correct
 
 ```
 public function addExample()
 ```
 
-###### Incorrect:
+###### Incorrect
 
 ```
 function addExample()
@@ -203,14 +203,14 @@ Helper function names should be lower case and an underscore used to separate wo
 
 PHP variables should be lower case and an underscore used to separate words.
 
-###### Correct:
+###### Correct
 
 ```
 $var = 123;
 $new_var = 12345;
 ```
 
-###### Incorrect: 
+###### Incorrect
 
 ```
 $Var = 123;
@@ -223,13 +223,13 @@ $newVar = 12345;
 
 User defined constants are set as upper case.
 
-###### Correct:
+###### Correct
 
 ```
 define('MY_VAR', 'My constant string value');
 ```
 
-###### Incorrect:
+###### Incorrect
 
 ```
 define('my_var', 'My constant string value');
@@ -241,13 +241,13 @@ define('my_var', 'My constant string value');
 
 These types of constant (true,false,null) are set as lower case
 
-###### Correct:
+###### Correct
 
 ```
 $my_var = true;
 ```
 
-###### Incorrect:
+###### Incorrect
 
 ```
 $my_var = TRUE;
@@ -259,12 +259,12 @@ $my_var = TRUE;
 
 Class names and id's should be hyphenated and not use an underscore
 
-###### Correct:
+###### Correct
 
 ```
 class="my-class"
 ```
-###### Incorrect:
+###### Incorrect
 
 ```
 class="my_class"
