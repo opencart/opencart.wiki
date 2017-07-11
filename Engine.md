@@ -10,15 +10,17 @@ There is no need to use the registry class directly with controllers as is avail
 
 ###### Example
 
-`$this->registry->get('cache')->get('products');`
+````
+$this->registry->get('cache')->get('products');
 
-is the same as 
+// is the same as 
 
-`$this->cache->get('products');`
+$this->cache->get('products');
 
-`$this->registry->get('cache')->get('products');`
+$this->registry->get('cache')->get('products');
 
-`$this->cache->get('products');`
+$this->cache->get('products');
+```
 
 ### Methods
 
