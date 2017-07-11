@@ -55,7 +55,7 @@ Sets a new library
 
 Checks if a library is using a key
 
-###### Parameters
+##### Parameters
 
 | Tables        | Type | Description |
 |:------------- |:-----|:------------|
