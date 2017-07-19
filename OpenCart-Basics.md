@@ -63,7 +63,7 @@ In the two application directories you will find the controller, model, view and
 
 ### Storage
 
-It's very important that you move the storage directory outside of the web directory as the files stored here can contain compromise the security of a users web site.
+It's very important that you move the storage directory outside of the web directory as the files stored here can contain information that can compromise the security of a users web site.
 
 * cache/
 * download/
@@ -81,7 +81,7 @@ Its important to understand about how parts of the OpenCart system are loaded be
 
 ### Page Loading
 
-Controllers can be directly called by users visiting the web site and also be accessed via the code using the [loader class](https://github.com/opencart/opencart/wiki/Engine#loader).
+Controllers can be directly called by users visiting the web site and also be accessed via the code using the [loader class]().
 
 The route URL variable in the address bar will need to match up with the path of the controller being called.
 
