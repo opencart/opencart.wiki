@@ -209,9 +209,8 @@ Description
 
 ```
 <?php
-class ControllerCmsBlog extends Controller {
-  // If no method is called index is called by default
-  public function index() {
+class ModelCmsBlog extends Controller {
+  public function getBlogs($data = array()) {
   
   }
 }
