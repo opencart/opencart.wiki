@@ -209,7 +209,7 @@ Description
 
 ```
 <?php
-class ModelCmsBlog extends Controller {
+class ModelCmsBlog extends Model {
   public function getBlogs($data = array()) {
   
   }
