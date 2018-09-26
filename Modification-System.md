@@ -144,7 +144,7 @@ The code to replace the search with.
 **Allowed Attributes**
 
 * trim="(true|false)"
-* position="(Replace|Before|After)" 
+* position="(replace|before|after)" 
 * offset="(number)"
 
 (note position can not be used if regex is set to true in the search attribute).
@@ -162,7 +162,7 @@ Example
             <search trim="true|false"><![CDATA[
             $data['column_left'] = $this->load->controller('common/column_left');
             ]]></search>
-            <add position="Replace|Before|After" trim="true|false" offset="2"><![CDATA[
+            <add position="replace|before|after" trim="true|false" offset="2"><![CDATA[
             test123
             ]]></add>
         </operation>
