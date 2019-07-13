@@ -20,7 +20,7 @@ A store owner may want to provide promotional features to customers or to receiv
 
 One of the service request that store owners may post frequently is to send notifications during the checkout process. An event can fulfill the task by capturing the expected results during checkout for, almost, unlimited features.
 
-One scenario would be about adding a product to the store from the admin - > catalog - > products page. As we all should know, by now, core files should never be edited. However, event files can either capture 'before' or 'after' an action occurred.
+One scenario would be about adding a product to the store from the admin - > catalog - > products page. As we all should know, by now, core files should never be edited. However, event files can either capture **before** or **after** an action occurred which means core files do not need to be edited in the store anymore.
 
 **NOTE**
 
