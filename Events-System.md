@@ -1,10 +1,10 @@
 **(Still working on the documentation)**
 
-## **// What is an event file?**
+## **What is an event file?**
 
 Since the Opencart release v2.2+, a new Engine has been added to the core. An event is a built-in mechanism, developed by Software Management, to launch automated tasks either from the admin or on the store-front end of the platform.
 
-## **// What does an event file do?**
+## **What does an event file do?**
 
 An event completes the tasks that: 
 
@@ -14,7 +14,7 @@ An event completes the tasks that:
 
 needs to achieve in the back-end of the store.
 
-## **// In which scenario must an event file be developed?**
+## **In which scenario must an event file be developed?**
 
 A store owner may want to provide promotional features to customers or to receive email notifications that the core does not specifically provide out-of-the-box. An event has the purpose to complete its tasks before loading its next event or action in the store's back-end.
 
