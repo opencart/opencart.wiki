@@ -1,7 +1,26 @@
 **(Still working on the documentation)**
 
-## What are events?
-In 2.2+ we have added a new events system, these are hooks that can be called before and after events such as a controller method call, model method call or templates being loaded. They give the ability to manipulate the input method parameters and returned output.
+## **// What is an event file?**
+
+Since the Opencart release v2.2+, a new Engine has been added to the core. An event is a built-in mechanism, developed by Software Management, to launch automated tasks either from the admin or on the store-front end of the platform.
+
+## **// What does an event file do?**
+
+An event completes the tasks that: 
+
+* a controller
+* a model
+* a theme override 
+
+needs to achieve in the back-end of the store.
+
+## **// In which scenario must an event file be developed?**
+
+A store owner may want to provide promotional features to customers or to receive email notifications that the core does not specifically provide out-of-the-box. An event has the purpose to complete its tasks before loading its next event or action in the store's back-end.
+
+One of the service request that store owners may post frequently is to send notifications during the checkout process. An event can fulfill the task by capturing the expected results during checkout for, almost, unlimited features.
+
+One scenario would be about adding a product to the store from the admin - > catalog - > products page. As we all should know, by now, core files should never be edited. However, event files can either capture 'before' or 'after' an action occurred.
 
 **NOTE**
 
