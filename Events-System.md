@@ -49,7 +49,7 @@ An action is defined route to its destination from where the sourced route needs
 
 For e.g:
 
-* admin/controller/extension/module/your_module.php would contain the method name: notify().
+* admin/controller/extension/module/your_module.php would contain the method name: notify()
 
 The defined action being captured from the Engine would then initiate that particular action being received by the trigger to complete the request electronically.
 
@@ -74,7 +74,7 @@ When initiating an **after** event, there are three parameters that needs to be 
 
 ## Which is the best way to test the outputs with an **after** event?
 
-In system/config/catalog.php file, at the bottom of the file, a debug key and value in an array are being commented by default as they should only be active for debug purposes. Once the debug activated, the codes can be tested in the catalog/controller/event/debug.php file. It is highly recommended to revert the change in the system/config/catalog.php file once the test is complete. If the store is running, it is also recommended to set the store under maintenance mode from the admin - > systems - > settings - > edit settings - > server tab - > maintenance mode: On before completing the tests.
+In system/config/catalog.php file, at the bottom of the file, a debug key and value in an array are being commented by default as they should only be active for debug purposes. Once the debug activated, the codes can be tested in the catalog/controller/event/debug.php file. It is highly recommended to revert the change in the system/config/catalog.php file once the test is complete. If the store is running live, it is also recommended to set the store under maintenance mode from the admin - > systems - > settings - > edit settings - > server tab - > maintenance mode: On before completing the tests.
 
 **NOTE**
 
