@@ -76,6 +76,10 @@ When initiating an **after** event, there are three parameters that needs to be 
 
 In system/config/catalog.php file, at the bottom of the file, a debug key and value in an array are being commented by default as they should only be active for debug purposes. Once the debug activated, the codes can be tested in the catalog/controller/event/debug.php file. It is highly recommended to revert the change in the system/config/catalog.php file once the test is complete. If the store is running live, it is also recommended to set the store under maintenance mode from the admin - > systems - > settings - > edit settings - > server tab - > maintenance mode: On before completing the tests.
 
+## Where can the events be monitored?
+
+The events can be monitored in the admin - > extensions - > events page.
+
 **NOTE**
 
 Since 2.2+ the events system has been updated so that controllers, models, views, language and config can have an event attached to them. In previous versions only model data could be overridden. 
