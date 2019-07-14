@@ -144,11 +144,9 @@ The route that is being called.
 ##### $data
 The data being being fed into the controller.
 
-##### $data
-The data being being fed into the controller.
-
 #### Return
 If you return the data it will stop any other actions that are
+
 ### View
 
 Input Parameters
@@ -164,9 +162,8 @@ the data
 #### Parameters
 
 ##### $route
-The route that
+The route that is being called.
 
 ### Config
-
 
 In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `eventSendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/controller/module/demo.php*
