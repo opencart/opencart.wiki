@@ -66,7 +66,9 @@ The sort order field is what defines the priority of an event before being initi
 When initiating a **before** event, there are two parameters that needs to be entered. Following the example with the notify() method, the two parameters would be:
 
 * $route: Originates from the query route (route=x)
-* $args: The scalar array using index numbers
+* $args: The scalar array using index numbers originating from the sourced method. For instance, when adding an order record to the history: $this->model_checkout_order->addOrderHistory($order_id, $order_status_id);
+
+The $args scalar array would then contain: $args[0] (order_id), $args[1] (order_status_id) . More information can be found in the catalog;/controller/mail/order.php file where the email order notifications between the store owner and the customer is located.
 
 When initiating an **after** event, there are three parameters that needs to be entered. Following the example with the notify() method, the third parameter would be:
 
