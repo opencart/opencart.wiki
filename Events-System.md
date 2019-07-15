@@ -65,14 +65,14 @@ The sort order field is what defines the priority of an event before being initi
 
 When initiating a **before** event, there are two parameters that needs to be entered. Following the example with the notify() method, the two parameters would be:
 
-* $route: Originates from the query route (route=x)
-* $args: The scalar array using index numbers originating from the sourced method. For instance, when adding an order record to the history: $this->model_checkout_order->addOrderHistory($order_id, $order_status_id);
+* $route: Originates from the query route (route=x). It can also be passed as a referenced variable.
+* $args: The scalar array using index numbers originating from the sourced method. For instance, when adding an order record to the history: $this->model_checkout_order->addOrderHistory($order_id, $order_status_id). It can also be passed as a referenced variable.
 
 The $args scalar array would then contain: $args[0] (order_id), $args[1] (order_status_id) . More information can be found in the catalog;/controller/mail/order.php file where the email order notifications between the store owner and the customer is located.
 
 When initiating an **after** event, there are three parameters that needs to be entered. Following the example with the notify() method, the third parameter would be:
 
-* $output: The output of the unique index from the scalar array. For instance, an event override has been created and an output result can be outputted from the theme file source codes and viewable on the browser.
+* $output: The output of the unique index from the scalar array. For instance, an event override has been created and an output result can be outputted from the theme file source codes and viewable on the browser. It can also be passed as a referenced variable.
 
 ## Which is the best way to test the outputs with an **after** event?
 
@@ -82,9 +82,44 @@ In system/config/catalog.php file, at the bottom of the file, a debug key and va
 
 The events can be monitored in the admin - > extensions - > events page.
 
+## How do we start by planning an extension event module?
+
+In the admin-end and catalog-end side, events are running independently. Which means, events being created on the admin-end does not reflect an event created on the catalog-end side as well. They both run separately. Both sides of the events can run on their separate sides without interfering on each other.
+
+## Controller-to-a-Model (CTAM) - Code Sample - Initiating a **before** event
+
+Followed is an example code that can be initiated as a **before** event, from a controller in order to call a model, in this case, about handling products automatically, with referenced variables in the method's parameters, in the admin/controller/extension/module/product_notification.php file (needs to be created):
+
+```
+<?php
+class ControllerExtensionModuleProductNotification extends Controller {
+    // admin/model/product/addProduct/before
+    public function addProduct(&$route, &$args) {
+        $this->load->model('catalog/product');
+
+        // While the product being added, we add the next statement below by loading the catalog product model
+        // by using the route (optional) and the scalar array of $args.
+    }
+}
+```
+
+The same method could be used with an **after** event by simply replacing:
+
+```
+// admin/model/product/addProduct/before
+    public function addProduct(&$route, &$args) {
+```
+
+with:
+
+```
+// admin/model/product/addProduct/after
+    public function addProduct(&$route, &$args, &$output) {
+```
+
 **NOTE**
 
-Since 2.2+ the events system has been updated so that controllers, models, views, language and config can have an event attached to them. In previous versions only model data could be overridden. 
+Since the release of Opencart, v2.2 and above, the events system has been updated so that controllers, models, views, language and config can have an event attached to them. In previous versions only model data could be overridden. 
 
 ## Registering your Events
 When your module is installed you will want to register all events that your script needs.
@@ -101,11 +136,19 @@ $this->load->model('setting/event');
 $this->model_setting_event->addEvent($code, $trigger, $action);
 ```
 
-**Example**
+- To initiate the **before** event.
 
 ```
-$this->model_setting_event->addEvent('my_theme', 'catalog/controller/catalog/product/before', 'my_theme/product');
+$this->model_setting_event->addEvent('product_notification', 'admin/controller/catalog/product/addProduct/before', 'extension/module/product_notification/addProduct');
 ```
+
+- To initiate an **after** event, simply change it to:
+
+```
+$this->model_setting_event->addEvent('product_notification', 'admin/controller/catalog/product/addProduct/after', 'extension/module/product_notification/addProduct');
+```
+
+## Themes
 
 #### Code
 Code should be a unique code that is unique only to your extensions. you could use your OpenCart username then the name of the extension.
