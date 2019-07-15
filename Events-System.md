@@ -93,7 +93,7 @@ Followed is an example code that can be initiated as a **before** event, from a 
 ```
 <?php
 class ControllerExtensionModuleProductNotification extends Controller {
-    // admin/model/product/addProduct/before
+    // admin/model/catalog/product/addProduct/before
     public function addProduct(&$route, &$args) {
         $this->load->model('catalog/product');
 
@@ -106,14 +106,14 @@ class ControllerExtensionModuleProductNotification extends Controller {
 The same method could be used with an **after** event by simply replacing:
 
 ```
-// admin/model/product/addProduct/before
+// admin/model/catalog/product/addProduct/before
     public function addProduct(&$route, &$args) {
 ```
 
 with:
 
 ```
-// admin/model/product/addProduct/after
+// admin/model/catalog/product/addProduct/after
     public function addProduct(&$route, &$args, &$output) {
 ```
 
