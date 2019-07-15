@@ -10,7 +10,9 @@ An event completes the tasks that:
 
 * a controller
 * a model
-* a theme override 
+* a theme override
+* a language
+* a config
 
 needs to achieve in the back-end of the store.
 
