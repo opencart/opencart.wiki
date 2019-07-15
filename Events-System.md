@@ -139,13 +139,13 @@ $this->model_setting_event->addEvent($code, $trigger, $action);
 - To initiate the **before** event.
 
 ```
-$this->model_setting_event->addEvent('product_notification', 'admin/controller/catalog/product/addProduct/before', 'extension/module/product_notification/addProduct');
+$this->model_setting_event->addEvent('product_notification', 'admin/model/catalog/product/addProduct/before', 'extension/module/product_notification/addProduct');
 ```
 
 - To initiate an **after** event, simply change it to:
 
 ```
-$this->model_setting_event->addEvent('product_notification', 'admin/controller/catalog/product/addProduct/after', 'extension/module/product_notification/addProduct');
+$this->model_setting_event->addEvent('product_notification', 'admin/model/catalog/product/addProduct/after', 'extension/module/product_notification/addProduct');
 ```
 
 ## Themes
