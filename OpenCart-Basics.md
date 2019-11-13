@@ -254,7 +254,7 @@ Catalog
 
 ### Helper
 
-(Description)
+Helper function runs a specific task with no dependence on other functions. You could create multiple helper functions for different tasks (ex. URL helper, File helper).
 
 #### Code Structure
 
