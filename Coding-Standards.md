@@ -19,7 +19,7 @@
 
 All PHP files with the exception of view/template files have the extension .php
 
-All view/template files have the extension .tpl
+All view/template files have the extension .twig
 
 Line feeds are handled automatically by Git, the repo is managed using LF. When cloning all line feeds will be converted automatically to your native environment (CRLF for Windows, LF for Mac/Linux).
 
@@ -43,7 +43,7 @@ All PHP files must include a closing tag for versions before 2.0. PHP files in a
 
 PHP files must be indented using the TAB character. 4 space tabs are not supported.
 
-HTML in template files (.tpl) must be indented using 2 spaces, not 4 spaces or TABS. JavaScript must be indented using the TAB character.
+HTML in template files (.twig) must be indented using 2 spaces, not 4 spaces or TABS. JavaScript must be indented using the TAB character.
 
 <a name="spacing" />
 
