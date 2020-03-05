@@ -211,7 +211,7 @@ When your module is uninstalled you will need to ensure that you remove all of t
 **Remove your Event**
 
 ```
-$this->model_setting_event->deleteEvent('my_theme');
+$this->model_setting_event->deleteEventByCode('my_theme');
 ```
 
 ## Using Events
