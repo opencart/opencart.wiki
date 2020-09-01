@@ -1,6 +1,12 @@
-In version 3.0 we have added some additional path restrictions so extensions being installed will not cause issues when uninstalling.
-
 Extension System
+
+
+extension filename
+setting up db tables
+over riding dashboard menu items.
+
+
+
 
 Types of extension
  
