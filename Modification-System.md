@@ -1,4 +1,4 @@
-As of OpenCart 3.1.0.0+ OCMOD will be removed from the OpenCart source code. Only the event system will be used for modifications.
+As of OpenCart 4+ OCMOD will be removed from the OpenCart source code. Only the event system will be used for modifications.
 
 OCMOD is a system that allows store owners to be able to modify their store by uploading a compressed file that contains XML, SQL and PHP files.
 
