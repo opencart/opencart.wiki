@@ -8,3 +8,5 @@ Overview
 * [Modification System](https://github.com/opencart/opencart/wiki/Modification-System)
 * [Extension System](https://github.com/opencart/opencart/wiki/Extension-System)
 * [Extension Building Tutorial Part 1](https://github.com/opencart/opencart/wiki/Extension-Building-Tutorial-Part-1)
+* [Extension Building - Languages](https://github.com/opencart/opencart/wiki/Extension-Building-Tutorial-Part-1)
+* [Extension Building - Themes](https://github.com/opencart/opencart/wiki/Extension-Building-Tutorial-Part-1)
