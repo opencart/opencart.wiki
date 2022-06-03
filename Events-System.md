@@ -135,7 +135,7 @@ $this->load->model('setting/event');
 **Register your Event**
 
 ```
-$this->model_setting_event->addEvent($code, $trigger, $action);
+$this->model_setting_event->addEvent($code, string $description, $trigger, $action);
 ```
 
 - To initiate the **before** event.
