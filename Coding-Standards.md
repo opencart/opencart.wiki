@@ -11,7 +11,7 @@
 * [User defined constants](#user-constants)
 * [PHP constants](#php-constants)
 * [HTML / CSS rules](#html-css)
-* [PHP CodeSniffer](#codesniffer)
+* [PHP CS Fixer](#cs-fixer)
 
 <a name="file-types" />
 
@@ -270,3 +270,22 @@ class="my-class"
 class="my_class"
 ```
 
+<a name="cs-fixer"/>
+
+## PHP Coding Standards Fixer
+
+Ensure your code adheres to the project's standards effortlessly by utilizing [PHP Coding Standards Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer). The provided configuration allows for automatic code formatting.
+
+If your IDE doesn't already integrate with php-cs-fixer, follow these steps to install it as a standalone tool:
+
+```
+mkdir -p tools/php-cs-fixer
+composer require --dev --working-dir=tools/php-cs-fixer friendsofphp/php-cs-fixer v3.41.1
+```
+
+Once installed, use the following command to apply code adjustments and align it with the project's Code Standard:
+```
+tools/php-cs-fixer/vendor/bin/php-cs-fixer fix -v
+```
+
+Integrating php-cs-fixer into your workflow ensures consistent code formatting, streamlining collaboration and maintaining a clean, standardized codebase.
