@@ -12,6 +12,7 @@
 * [PHP constants](#php-constants)
 * [HTML / CSS rules](#html-css)
 * [PHP CS Fixer](#cs-fixer)
+* [PHPStan](#phpstan)
 
 <a name="file-types" />
 
@@ -280,7 +281,7 @@ If your IDE doesn't already integrate with php-cs-fixer, follow these steps to i
 
 ```
 mkdir -p tools/php-cs-fixer
-composer require --dev --working-dir=tools/php-cs-fixer friendsofphp/php-cs-fixer v3.41.1
+composer require --working-dir=tools/php-cs-fixer friendsofphp/php-cs-fixer v3.41.1
 ```
 
 Once installed, use the following command to apply code adjustments and align it with the project's Code Standard:
@@ -289,3 +290,20 @@ tools/php-cs-fixer/vendor/bin/php-cs-fixer fix -v
 ```
 
 Integrating php-cs-fixer into your workflow ensures consistent code formatting, streamlining collaboration and maintaining a clean, standardized codebase.
+
+<a name="phpstan"/>
+
+## Static Code Analysis
+
+To preempt common coding mistakes, the code undergoes thorough analysis with the PHPStan code analyzer. If your IDE does not have native integration with PHPStan, you can install it as a standalone tool by following these steps:
+
+```
+mkdir -p tools/phpstan
+composer require --working-dir=tools/phpstan phpstan/phpstan 1.10.41
+```
+
+Once PHPStan is installed, initiate the following command to analyze your code changes and identify any potential issues:
+```
+tools/phpstan/vendor/bin/phpstan
+```
+Leveraging PHPStan enhances code quality by detecting errors and inconsistencies early in the development process. This proactive approach aids in maintaining a robust and error-free codebase.
