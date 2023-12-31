@@ -295,7 +295,7 @@ Integrating php-cs-fixer into your workflow ensures consistent code formatting, 
 
 ## Static Code Analysis
 
-To preempt common coding mistakes, the code undergoes thorough analysis with the PHPStan code analyzer. If your IDE does not have native integration with PHPStan, you can install it as a standalone tool by following these steps:
+To preempt common coding mistakes, the code undergoes thorough analysis with the [PHPStan](https://github.com/phpstan/phpstan-src/) code analyzer. If your IDE does not have native integration with PHPStan, you can install it as a standalone tool by following these steps:
 
 ```
 mkdir -p tools/phpstan
