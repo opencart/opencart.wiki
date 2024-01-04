@@ -281,7 +281,7 @@ If your IDE doesn't already integrate with php-cs-fixer, follow these steps to i
 
 ```
 mkdir -p tools/php-cs-fixer
-composer require --working-dir=tools/php-cs-fixer --dev friendsofphp/php-cs-fixer v3.41.1
+composer require --working-dir=tools/php-cs-fixer --dev friendsofphp/php-cs-fixer v3.46.0
 ```
 
 Once installed, use the following command to apply code adjustments and align it with the project's Code Standard:
@@ -299,7 +299,7 @@ To preempt common coding mistakes, the code undergoes thorough analysis with the
 
 ```
 mkdir -p tools/phpstan
-composer require --working-dir=tools/phpstan --dev phpstan/phpstan 1.10.41
+composer require --working-dir=tools/phpstan --dev phpstan/phpstan 1.10.50
 ```
 
 Once PHPStan is installed, initiate the following command to analyze your code changes and identify any potential issues:
