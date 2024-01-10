@@ -299,7 +299,7 @@ To preempt common coding mistakes, the code undergoes thorough analysis with the
 
 ```
 mkdir -p tools/phpstan
-composer require --working-dir=tools/phpstan --dev phpstan/phpstan 1.10.50
+composer require --working-dir=tools/phpstan --dev phpstan/phpstan 1.10.55
 ```
 
 Once PHPStan is installed, initiate the following command to analyze your code changes and identify any potential issues:
