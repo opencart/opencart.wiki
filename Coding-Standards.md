@@ -281,7 +281,7 @@ If your IDE doesn't already integrate with php-cs-fixer, follow these steps to i
 
 ```
 mkdir -p tools/php-cs-fixer
-composer require --working-dir=tools/php-cs-fixer --dev friendsofphp/php-cs-fixer v3.46.0
+composer require --working-dir=tools/php-cs-fixer --dev friendsofphp/php-cs-fixer v3.49.0
 ```
 
 Once installed, use the following command to apply code adjustments and align it with the project's Code Standard:
