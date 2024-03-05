@@ -277,16 +277,11 @@ class="my_class"
 
 Ensure your code adheres to the project's standards effortlessly by utilizing [PHP Coding Standards Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer). The provided configuration allows for automatic code formatting.
 
-If your IDE doesn't already integrate with php-cs-fixer, follow these steps to install it as a standalone tool:
+If your IDE doesn't already integrate with php-cs-fixer, run it as a standalone tool:
 
+Use the following command to apply code adjustments and align it with the project's Code Standard:
 ```
-mkdir -p tools/php-cs-fixer
-composer require --working-dir=tools/php-cs-fixer --dev friendsofphp/php-cs-fixer v3.49.0
-```
-
-Once installed, use the following command to apply code adjustments and align it with the project's Code Standard:
-```
-tools/php-cs-fixer/vendor/bin/php-cs-fixer fix -v
+php tools/php-cs-fixer.phar fix -v
 ```
 
 Integrating php-cs-fixer into your workflow ensures consistent code formatting, streamlining collaboration and maintaining a clean, standardized codebase.
@@ -295,15 +290,10 @@ Integrating php-cs-fixer into your workflow ensures consistent code formatting, 
 
 ## Static Code Analysis
 
-To preempt common coding mistakes, the code undergoes thorough analysis with the [PHPStan](https://github.com/phpstan/phpstan-src/) code analyzer. If your IDE does not have native integration with PHPStan, you can install it as a standalone tool by following these steps:
+To preempt common coding mistakes, the code undergoes thorough analysis with the [PHPStan](https://phpstan.org/) code analyzer. If your IDE does not have native integration with PHPStan, you can use it as a standalone tool:
 
+Initiate the following command to analyze your code changes and identify any potential issues:
 ```
-mkdir -p tools/phpstan
-composer require --working-dir=tools/phpstan --dev phpstan/phpstan 1.10.55
-```
-
-Once PHPStan is installed, initiate the following command to analyze your code changes and identify any potential issues:
-```
-tools/phpstan/vendor/bin/phpstan
+php tools/phpstan.phar
 ```
 Leveraging PHPStan enhances code quality by detecting errors and inconsistencies early in the development process. This proactive approach aids in maintaining a robust and error-free codebase.
